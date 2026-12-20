@@ -18767,7 +18767,7 @@ var require_jsx_dev_runtime = __commonJS(function(exports, module) {
 var import_client = __toESM(require_client(), 1);
 
 // src/App.tsx
-var import_react11 = __toESM(require_react(), 1);
+var import_react12 = __toESM(require_react(), 1);
 // node_modules/lucide-react/dist/esm/createLucideIcon.mjs
 var import_react3 = __toESM(require_react(), 1);
 
@@ -19196,8 +19196,19 @@ var __iconData15 = {
 };
 __iconData15.node;
 var Lightbulb = createLucideIcon(__iconData15);
-// node_modules/lucide-react/dist/esm/icons/message-circle.mjs
+// node_modules/lucide-react/dist/esm/icons/lock.mjs
 var __iconData16 = {
+  name: "lock",
+  size: 24,
+  node: [
+    ["rect", { width: "18", height: "11", x: "3", y: "11", rx: "2", ry: "2", key: "1w4ew1" }],
+    ["path", { d: "M7 11V7a5 5 0 0 1 10 0v4", key: "fwvmzm" }]
+  ]
+};
+__iconData16.node;
+var Lock = createLucideIcon(__iconData16);
+// node_modules/lucide-react/dist/esm/icons/message-circle.mjs
+var __iconData17 = {
   name: "message-circle",
   size: 24,
   node: [
@@ -19210,10 +19221,10 @@ var __iconData16 = {
     ]
   ]
 };
-__iconData16.node;
-var MessageCircle = createLucideIcon(__iconData16);
+__iconData17.node;
+var MessageCircle = createLucideIcon(__iconData17);
 // node_modules/lucide-react/dist/esm/icons/play.mjs
-var __iconData17 = {
+var __iconData18 = {
   name: "play",
   size: 24,
   node: [
@@ -19226,10 +19237,10 @@ var __iconData17 = {
     ]
   ]
 };
-__iconData17.node;
-var Play = createLucideIcon(__iconData17);
+__iconData18.node;
+var Play = createLucideIcon(__iconData18);
 // node_modules/lucide-react/dist/esm/icons/plus.mjs
-var __iconData18 = {
+var __iconData19 = {
   name: "plus",
   size: 24,
   node: [
@@ -19237,10 +19248,10 @@ var __iconData18 = {
     ["path", { d: "M12 5v14", key: "s699le" }]
   ]
 };
-__iconData18.node;
-var Plus = createLucideIcon(__iconData18);
+__iconData19.node;
+var Plus = createLucideIcon(__iconData19);
 // node_modules/lucide-react/dist/esm/icons/rotate-ccw.mjs
-var __iconData19 = {
+var __iconData20 = {
   name: "rotate-ccw",
   size: 24,
   node: [
@@ -19248,10 +19259,10 @@ var __iconData19 = {
     ["path", { d: "M3 3v5h5", key: "1xhq8a" }]
   ]
 };
-__iconData19.node;
-var RotateCcw = createLucideIcon(__iconData19);
+__iconData20.node;
+var RotateCcw = createLucideIcon(__iconData20);
 // node_modules/lucide-react/dist/esm/icons/scan-search.mjs
-var __iconData20 = {
+var __iconData21 = {
   name: "scan-search",
   size: 24,
   node: [
@@ -19263,10 +19274,10 @@ var __iconData20 = {
     ["path", { d: "m16 16-1.9-1.9", key: "1dq9hf" }]
   ]
 };
-__iconData20.node;
-var ScanSearch = createLucideIcon(__iconData20);
+__iconData21.node;
+var ScanSearch = createLucideIcon(__iconData21);
 // node_modules/lucide-react/dist/esm/icons/send.mjs
-var __iconData21 = {
+var __iconData22 = {
   name: "send",
   size: 24,
   node: [
@@ -19280,10 +19291,10 @@ var __iconData21 = {
     ["path", { d: "M20.7 3.3 9.34 14.66", key: "zlf921" }]
   ]
 };
-__iconData21.node;
-var Send = createLucideIcon(__iconData21);
+__iconData22.node;
+var Send = createLucideIcon(__iconData22);
 // node_modules/lucide-react/dist/esm/icons/swords.mjs
-var __iconData22 = {
+var __iconData23 = {
   name: "swords",
   size: 24,
   node: [
@@ -19309,10 +19320,10 @@ var __iconData22 = {
     ["path", { d: "M7.5 16.5 4 20", key: "14nozp" }]
   ]
 };
-__iconData22.node;
-var Swords = createLucideIcon(__iconData22);
+__iconData23.node;
+var Swords = createLucideIcon(__iconData23);
 // node_modules/lucide-react/dist/esm/icons/trending-up.mjs
-var __iconData23 = {
+var __iconData24 = {
   name: "trending-up",
   size: 24,
   node: [
@@ -19320,10 +19331,10 @@ var __iconData23 = {
     ["path", { d: "m22 7-8.5 8.5-5-5L2 17", key: "1t1m79" }]
   ]
 };
-__iconData23.node;
-var TrendingUp = createLucideIcon(__iconData23);
+__iconData24.node;
+var TrendingUp = createLucideIcon(__iconData24);
 // node_modules/lucide-react/dist/esm/icons/x.mjs
-var __iconData24 = {
+var __iconData25 = {
   name: "x",
   size: 24,
   node: [
@@ -19331,8 +19342,8 @@ var __iconData24 = {
     ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
   ]
 };
-__iconData24.node;
-var X = createLucideIcon(__iconData24);
+__iconData25.node;
+var X = createLucideIcon(__iconData25);
 // src/lib/storage.ts
 var PROGRESS_KEY = "caissa.progress.v2";
 var GAMES_KEY = "caissa.games.v1";
@@ -26962,8 +26973,357 @@ function CoachChat({
   }, undefined, true, undefined, this);
 }
 
+// src/components/LockGate.tsx
+var import_react5 = __toESM(require_react(), 1);
+
+// src/lib/lockConfig.ts
+var LOCK_USER_ID = "ryan";
+var LOCK_SALT = "e7e67b8fbd7e0b6d285f8c055afd2cd9";
+var LOCK_ROUNDS = 120000;
+var LOCK_PASSWORD_HASH = "544087d2ae61c76b6238c9b6877aceb8c049c28747fe8b1c15ae3ee5ce8d2d8e";
+
+// src/lib/sha256.ts
+var K = new Uint32Array([
+  1116352408,
+  1899447441,
+  3049323471,
+  3921009573,
+  961987163,
+  1508970993,
+  2453635748,
+  2870763221,
+  3624381080,
+  310598401,
+  607225278,
+  1426881987,
+  1925078388,
+  2162078206,
+  2614888103,
+  3248222580,
+  3835390401,
+  4022224774,
+  264347078,
+  604807628,
+  770255983,
+  1249150122,
+  1555081692,
+  1996064986,
+  2554220882,
+  2821834349,
+  2952996808,
+  3210313671,
+  3336571891,
+  3584528711,
+  113926993,
+  338241895,
+  666307205,
+  773529912,
+  1294757372,
+  1396182291,
+  1695183700,
+  1986661051,
+  2177026350,
+  2456956037,
+  2730485921,
+  2820302411,
+  3259730800,
+  3345764771,
+  3516065817,
+  3600352804,
+  4094571909,
+  275423344,
+  430227734,
+  506948616,
+  659060556,
+  883997877,
+  958139571,
+  1322822218,
+  1537002063,
+  1747873779,
+  1955562222,
+  2024104815,
+  2227730452,
+  2361852424,
+  2428436474,
+  2756734187,
+  3204031479,
+  3329325298
+]);
+var ror = (x, n) => x >>> n | x << 32 - n;
+function sha256Bytes(data) {
+  const len = data.length;
+  const paddedLen = len + 9 + 63 >> 6 << 6;
+  const msg = new Uint8Array(paddedLen);
+  msg.set(data);
+  msg[len] = 128;
+  const view = new DataView(msg.buffer);
+  view.setUint32(paddedLen - 8, Math.floor(len / 536870912) >>> 0, false);
+  view.setUint32(paddedLen - 4, len << 3 >>> 0, false);
+  let h0 = 1779033703;
+  let h1 = 3144134277;
+  let h2 = 1013904242;
+  let h3 = 2773480762;
+  let h4 = 1359893119;
+  let h5 = 2600822924;
+  let h6 = 528734635;
+  let h7 = 1541459225;
+  const w = new Uint32Array(64);
+  for (let off = 0;off < paddedLen; off += 64) {
+    for (let i = 0;i < 16; i++)
+      w[i] = view.getUint32(off + i * 4, false);
+    for (let i = 16;i < 64; i++) {
+      const x = w[i - 15];
+      const y = w[i - 2];
+      const s0 = ror(x, 7) ^ ror(x, 18) ^ x >>> 3;
+      const s1 = ror(y, 17) ^ ror(y, 19) ^ y >>> 10;
+      w[i] = w[i - 16] + s0 + w[i - 7] + s1 >>> 0;
+    }
+    let a = h0;
+    let b = h1;
+    let c = h2;
+    let d = h3;
+    let e = h4;
+    let f = h5;
+    let g = h6;
+    let h = h7;
+    for (let i = 0;i < 64; i++) {
+      const S1 = ror(e, 6) ^ ror(e, 11) ^ ror(e, 25);
+      const ch = e & f ^ ~e & g;
+      const t1 = h + S1 + ch + K[i] + w[i] >>> 0;
+      const S0 = ror(a, 2) ^ ror(a, 13) ^ ror(a, 22);
+      const maj = a & b ^ a & c ^ b & c;
+      const t2 = S0 + maj >>> 0;
+      h = g;
+      g = f;
+      f = e;
+      e = d + t1 >>> 0;
+      d = c;
+      c = b;
+      b = a;
+      a = t1 + t2 >>> 0;
+    }
+    h0 = h0 + a >>> 0;
+    h1 = h1 + b >>> 0;
+    h2 = h2 + c >>> 0;
+    h3 = h3 + d >>> 0;
+    h4 = h4 + e >>> 0;
+    h5 = h5 + f >>> 0;
+    h6 = h6 + g >>> 0;
+    h7 = h7 + h >>> 0;
+  }
+  const out = new Uint8Array(32);
+  const ov = new DataView(out.buffer);
+  ov.setUint32(0, h0, false);
+  ov.setUint32(4, h1, false);
+  ov.setUint32(8, h2, false);
+  ov.setUint32(12, h3, false);
+  ov.setUint32(16, h4, false);
+  ov.setUint32(20, h5, false);
+  ov.setUint32(24, h6, false);
+  ov.setUint32(28, h7, false);
+  return out;
+}
+function utf8Bytes(text) {
+  return new TextEncoder().encode(text);
+}
+function bytesToHex(bytes) {
+  let out = "";
+  for (let i = 0;i < bytes.length; i++)
+    out += bytes[i].toString(16).padStart(2, "0");
+  return out;
+}
+
+// src/lib/lockCore.ts
+function lockDigest(userId, password, salt, rounds) {
+  const saltBytes = utf8Bytes(salt);
+  const seed = utf8Bytes(`caissa-lock-v1\x00${salt}\x00${userId.trim().toLowerCase()}\x00${password}`);
+  let digest = sha256Bytes(seed);
+  for (let i = 1;i < rounds; i++) {
+    const buf = new Uint8Array(digest.length + saltBytes.length);
+    buf.set(digest, 0);
+    buf.set(saltBytes, digest.length);
+    digest = sha256Bytes(buf);
+  }
+  return bytesToHex(digest);
+}
+
+// src/lib/lock.ts
+var UNLOCK_KEY = "caissa-unlock-v1";
+var LOCAL_HOSTS = new Set(["localhost", "127.0.0.1", "::1", "[::1]"]);
+function isHostedCopy() {
+  return typeof window !== "undefined" && !LOCAL_HOSTS.has(window.location.hostname);
+}
+function verifyLock(userId, password) {
+  if (userId.trim().toLowerCase() !== LOCK_USER_ID)
+    return false;
+  const digest = lockDigest(userId, password, LOCK_SALT, LOCK_ROUNDS);
+  if (digest.length !== LOCK_PASSWORD_HASH.length)
+    return false;
+  let diff = 0;
+  for (let i = 0;i < digest.length; i++)
+    diff |= digest.charCodeAt(i) ^ LOCK_PASSWORD_HASH.charCodeAt(i);
+  return diff === 0;
+}
+function hasStoredUnlock() {
+  try {
+    return window.localStorage.getItem(UNLOCK_KEY) === LOCK_PASSWORD_HASH;
+  } catch {
+    return false;
+  }
+}
+function storeUnlock() {
+  try {
+    window.localStorage.setItem(UNLOCK_KEY, LOCK_PASSWORD_HASH);
+  } catch {}
+}
+function clearUnlock() {
+  try {
+    window.localStorage.removeItem(UNLOCK_KEY);
+  } catch {}
+}
+
+// src/components/LockGate.tsx
+var jsx_dev_runtime3 = __toESM(require_jsx_dev_runtime(), 1);
+var LockContext = import_react5.createContext(null);
+function useLockApp() {
+  return import_react5.useContext(LockContext);
+}
+function LockGate({ children }) {
+  const gated = isHostedCopy();
+  const [unlocked, setUnlocked] = import_react5.useState(() => !gated || hasStoredUnlock());
+  const [userId, setUserId] = import_react5.useState("");
+  const [password, setPassword] = import_react5.useState("");
+  const [error, setError] = import_react5.useState("");
+  const [busy, setBusy] = import_react5.useState(false);
+  const busyRef = import_react5.useRef(false);
+  const lock = import_react5.useCallback(() => {
+    clearUnlock();
+    busyRef.current = false;
+    setBusy(false);
+    setPassword("");
+    setError("");
+    setUnlocked(false);
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }, []);
+  const submit = (event) => {
+    event.preventDefault();
+    if (busyRef.current)
+      return;
+    const user = userId.trim();
+    if (!user || !password) {
+      setError("Enter your user ID and password.");
+      return;
+    }
+    setError("");
+    busyRef.current = true;
+    setBusy(true);
+    window.setTimeout(() => {
+      let ok = false;
+      try {
+        ok = verifyLock(user, password);
+      } catch {
+        ok = false;
+      }
+      busyRef.current = false;
+      setBusy(false);
+      setPassword("");
+      if (ok) {
+        storeUnlock();
+        setUnlocked(true);
+      } else {
+        setError("That user ID or password is not correct.");
+      }
+    }, 40);
+  };
+  if (!gated || unlocked) {
+    return /* @__PURE__ */ jsx_dev_runtime3.jsxDEV(LockContext.Provider, {
+      value: gated ? lock : null,
+      children
+    }, undefined, false, undefined, this);
+  }
+  return /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("main", {
+    className: "lock-screen",
+    children: /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("form", {
+      className: "lock-card",
+      onSubmit: submit,
+      noValidate: true,
+      "aria-labelledby": "lock-title",
+      children: [
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+          className: "lock-crest",
+          children: /* @__PURE__ */ jsx_dev_runtime3.jsxDEV(Crest, {
+            size: 52
+          }, undefined, false, undefined, this)
+        }, undefined, false, undefined, this),
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+          className: "lock-eyebrow",
+          children: "Private chess practice"
+        }, undefined, false, undefined, this),
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("h1", {
+          className: "lock-title",
+          id: "lock-title",
+          children: "Caïssa"
+        }, undefined, false, undefined, this),
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("p", {
+          className: "lock-lede",
+          children: "This copy is locked. Enter your user ID and password to open it."
+        }, undefined, false, undefined, this),
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("label", {
+          className: "lock-field",
+          children: [
+            /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+              children: "User ID"
+            }, undefined, false, undefined, this),
+            /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("input", {
+              type: "text",
+              name: "userid",
+              autoComplete: "username",
+              autoCapitalize: "none",
+              autoCorrect: "off",
+              spellCheck: false,
+              value: userId,
+              onChange: (event) => setUserId(event.target.value),
+              autoFocus: true
+            }, undefined, false, undefined, this)
+          ]
+        }, undefined, true, undefined, this),
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("label", {
+          className: "lock-field",
+          children: [
+            /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+              children: "Password"
+            }, undefined, false, undefined, this),
+            /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("input", {
+              type: "password",
+              name: "password",
+              autoComplete: "current-password",
+              value: password,
+              onChange: (event) => setPassword(event.target.value)
+            }, undefined, false, undefined, this)
+          ]
+        }, undefined, true, undefined, this),
+        error && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("p", {
+          className: "lock-error",
+          role: "alert",
+          children: error
+        }, undefined, false, undefined, this),
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("button", {
+          type: "submit",
+          className: "lock-submit",
+          disabled: busy,
+          children: busy ? "Checking…" : "Unlock"
+        }, undefined, false, undefined, this),
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("p", {
+          className: "lock-foot",
+          children: "Progress stays in this browser. Nothing is uploaded."
+        }, undefined, false, undefined, this)
+      ]
+    }, undefined, true, undefined, this)
+  }, undefined, false, undefined, this);
+}
+
 // src/pages/PlayPage.tsx
-var import_react7 = __toESM(require_react(), 1);
+var import_react8 = __toESM(require_react(), 1);
 
 // src/data/personas.ts
 var PERSONAS = [
@@ -27023,8 +27383,8 @@ function personaById(id) {
 }
 
 // src/components/ChessBoard.tsx
-var import_react5 = __toESM(require_react(), 1);
-var jsx_dev_runtime3 = __toESM(require_jsx_dev_runtime(), 1);
+var import_react6 = __toESM(require_react(), 1);
+var jsx_dev_runtime4 = __toESM(require_jsx_dev_runtime(), 1);
 var FILES2 = ["a", "b", "c", "d", "e", "f", "g", "h"];
 var PIECE_NAMES2 = {
   k: "king",
@@ -27077,10 +27437,10 @@ function ArrowShape({ arrow, orientation }) {
   const rightX = baseX - px * headWidth;
   const rightY = baseY - py * headWidth;
   const color = ARROW_COLORS[arrow.color ?? "gold"];
-  return /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("g", {
+  return /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("g", {
     opacity: 0.9,
     children: [
-      /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("line", {
+      /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("line", {
         x1: startX,
         y1: startY,
         x2: baseX + ux * 0.04,
@@ -27090,7 +27450,7 @@ function ArrowShape({ arrow, orientation }) {
         strokeLinecap: "round",
         strokeDasharray: arrow.dashed ? "0.18 0.14" : undefined
       }, undefined, false, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("polygon", {
+      /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("polygon", {
         points: `${tipX},${tipY} ${leftX},${leftY} ${rightX},${rightY}`,
         fill: color,
         stroke: color,
@@ -27111,14 +27471,14 @@ function ChessBoard({
   highlights = [],
   label = "Chess board"
 }) {
-  const game = import_react5.useMemo(() => {
+  const game = import_react6.useMemo(() => {
     try {
       return new Chess(fen);
     } catch {
       return new Chess;
     }
   }, [fen]);
-  const cellMap = import_react5.useMemo(() => {
+  const cellMap = import_react6.useMemo(() => {
     const map = new Map;
     for (const row of game.board()) {
       for (const cell of row) {
@@ -27128,9 +27488,9 @@ function ChessBoard({
     }
     return map;
   }, [game]);
-  const [selected, setSelected] = import_react5.useState(null);
-  const [pendingPromotion, setPendingPromotion] = import_react5.useState(null);
-  const targetSquares = import_react5.useMemo(() => {
+  const [selected, setSelected] = import_react6.useState(null);
+  const [pendingPromotion, setPendingPromotion] = import_react6.useState(null);
+  const targetSquares = import_react6.useMemo(() => {
     if (!selected)
       return new Set;
     try {
@@ -27140,11 +27500,11 @@ function ChessBoard({
       return new Set;
     }
   }, [selected, game]);
-  import_react5.useEffect(() => {
+  import_react6.useEffect(() => {
     setSelected(null);
     setPendingPromotion(null);
   }, [fen]);
-  const checkSquare = import_react5.useMemo(() => {
+  const checkSquare = import_react6.useMemo(() => {
     if (!game.isCheck())
       return null;
     const turn = game.turn();
@@ -27154,7 +27514,7 @@ function ChessBoard({
     }
     return null;
   }, [game, cellMap]);
-  const highlightMap = import_react5.useMemo(() => {
+  const highlightMap = import_react6.useMemo(() => {
     const map = new Map;
     for (const h of highlights)
       map.set(h.square, h.tone);
@@ -27208,9 +27568,9 @@ function ChessBoard({
       });
     }
   }
-  return /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
     className: "board-frame",
-    children: /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("div", {
+    children: /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
       className: `board ${interactive && !disabled ? "board-playable" : ""}`,
       role: "grid",
       "aria-label": label,
@@ -27232,7 +27592,7 @@ function ChessBoard({
             extraTone ? `tone-${extraTone}` : ""
           ].filter(Boolean).join(" ");
           const pieceLabel = piece ? `${piece.color === "w" ? "White" : "Black"} ${PIECE_NAMES2[piece.type]}` : "empty";
-          return /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("button", {
+          return /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("button", {
             type: "button",
             className: classes,
             onClick: () => handleSquareClick(square),
@@ -27240,59 +27600,59 @@ function ChessBoard({
             tabIndex: -1,
             "aria-label": `${square}, ${pieceLabel}${isTarget ? ", legal move" : ""}`,
             children: [
-              showRank && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+              showRank && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("span", {
                 className: "coord coord-rank",
                 children: Number(square[1])
               }, undefined, false, undefined, this),
-              showFile && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+              showFile && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("span", {
                 className: "coord coord-file",
                 children: square[0]
               }, undefined, false, undefined, this),
-              piece && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("img", {
+              piece && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("img", {
                 className: `piece piece-${piece.color}`,
                 src: `/pieces/${piece.color}${piece.type.toUpperCase()}.svg`,
                 alt: "",
                 draggable: false
               }, undefined, false, undefined, this),
-              isTarget && !isCapture && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+              isTarget && !isCapture && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("span", {
                 className: "legal-dot",
                 "aria-hidden": "true"
               }, undefined, false, undefined, this),
-              isCapture && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+              isCapture && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("span", {
                 className: "capture-ring",
                 "aria-hidden": "true"
               }, undefined, false, undefined, this)
             ]
           }, square, true, undefined, this);
         }),
-        arrows.length > 0 && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("svg", {
+        arrows.length > 0 && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("svg", {
           className: "board-arrows",
           viewBox: "0 0 8 8",
           preserveAspectRatio: "none",
           "aria-hidden": "true",
-          children: arrows.map((arrow, index) => /* @__PURE__ */ jsx_dev_runtime3.jsxDEV(ArrowShape, {
+          children: arrows.map((arrow, index) => /* @__PURE__ */ jsx_dev_runtime4.jsxDEV(ArrowShape, {
             arrow,
             orientation
           }, `${arrow.from}-${arrow.to}-${index}`, false, undefined, this))
         }, undefined, false, undefined, this),
-        pendingPromotion && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("div", {
+        pendingPromotion && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
           className: "promotion-veil",
           onMouseDown: (event) => {
             if (event.target === event.currentTarget)
               setPendingPromotion(null);
           },
-          children: /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("div", {
+          children: /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
             className: "promotion-card",
             role: "dialog",
             "aria-label": "Choose a promotion piece",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("span", {
                 className: "promotion-eyebrow",
                 children: "Promote to"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
                 className: "promotion-options",
-                children: ["q", "r", "b", "n"].map((piece) => /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("button", {
+                children: ["q", "r", "b", "n"].map((piece) => /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("button", {
                   type: "button",
                   className: "promotion-option",
                   onClick: () => {
@@ -27302,7 +27662,7 @@ function ChessBoard({
                     onMove?.({ from: promotion.from, to: promotion.to, promotion: piece });
                   },
                   "aria-label": `Promote to ${PIECE_NAMES2[piece]}`,
-                  children: /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("img", {
+                  children: /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("img", {
                     src: `/pieces/${pendingPromotion.color}${piece.toUpperCase()}.svg`,
                     alt: PIECE_NAMES2[piece],
                     draggable: false
@@ -27318,9 +27678,9 @@ function ChessBoard({
 }
 
 // src/components/Modal.tsx
-var import_react6 = __toESM(require_react(), 1);
+var import_react7 = __toESM(require_react(), 1);
 var import_react_dom = __toESM(require_react_dom(), 1);
-var jsx_dev_runtime4 = __toESM(require_jsx_dev_runtime(), 1);
+var jsx_dev_runtime5 = __toESM(require_jsx_dev_runtime(), 1);
 function Modal({
   open,
   onClose,
@@ -27330,7 +27690,7 @@ function Modal({
   closeLabel = "Close dialog",
   showClose = true
 }) {
-  import_react6.useEffect(() => {
+  import_react7.useEffect(() => {
     if (!open)
       return;
     const onKey = (event) => {
@@ -27347,24 +27707,24 @@ function Modal({
   }, [open, onClose]);
   if (!open)
     return null;
-  return import_react_dom.createPortal(/* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
+  return import_react_dom.createPortal(/* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
     className: "modal-backdrop",
     onMouseDown: (event) => {
       if (event.target === event.currentTarget && onClose)
         onClose();
     },
-    children: /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
+    children: /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
       className: `modal-shell ${className}`,
       role: "dialog",
       "aria-modal": "true",
       "aria-labelledby": labelledBy,
       children: [
-        showClose && onClose && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("button", {
+        showClose && onClose && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
           type: "button",
           className: "modal-close",
           onClick: onClose,
           "aria-label": closeLabel,
-          children: /* @__PURE__ */ jsx_dev_runtime4.jsxDEV(X, {
+          children: /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(X, {
             size: 18,
             strokeWidth: 1.6
           }, undefined, false, undefined, this)
@@ -27376,7 +27736,7 @@ function Modal({
 }
 
 // src/pages/PlayPage.tsx
-var jsx_dev_runtime5 = __toESM(require_jsx_dev_runtime(), 1);
+var jsx_dev_runtime6 = __toESM(require_jsx_dev_runtime(), 1);
 function drawReason(game) {
   if (game.isStalemate())
     return "Stalemate";
@@ -27395,91 +27755,91 @@ function NewGameDialog({
   suggested,
   onStart
 }) {
-  const [selectedPersona, setSelectedPersona] = import_react7.useState("adaptive");
-  const [color, setColor] = import_react7.useState(currentColor);
-  import_react7.useEffect(() => {
+  const [selectedPersona, setSelectedPersona] = import_react8.useState("adaptive");
+  const [color, setColor] = import_react8.useState(currentColor);
+  import_react8.useEffect(() => {
     if (open) {
       setSelectedPersona("adaptive");
       setColor(currentColor);
     }
   }, [open, suggested.strength, currentColor]);
-  return /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Modal, {
+  return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Modal, {
     open,
     onClose,
     className: "setup-modal",
     labelledBy: "setup-title",
-    children: /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+    children: /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
       className: "setup-grid",
       children: [
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
           className: "setup-intro",
           children: [
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Crest, {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Crest, {
               size: 40,
               piece: "wN"
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
               className: "eyebrow eyebrow-ink",
               children: "New game"
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("h2", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("h2", {
               id: "setup-title",
               children: "Pick an opponent."
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("p", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
               children: "The suggested opponent follows your results. It moves up when you win and down when you lose. Pick a fixed level if you want a set test."
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("fieldset", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("fieldset", {
               className: "color-choice",
               children: [
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("legend", {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("legend", {
                   className: "field-label",
                   children: "Your side"
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                   className: "color-options",
                   children: [
-                    /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                    /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                       type: "button",
                       className: `color-option ${color === "w" ? "is-selected" : ""}`,
                       onClick: () => setColor("w"),
                       "aria-pressed": color === "w",
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("img", {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("img", {
                           src: "/pieces/wK.svg",
                           alt: ""
                         }, undefined, false, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                           children: "White"
                         }, undefined, false, undefined, this)
                       ]
                     }, undefined, true, undefined, this),
-                    /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                    /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                       type: "button",
                       className: `color-option color-option-random ${color === "random" ? "is-selected" : ""}`,
                       onClick: () => setColor("random"),
                       "aria-pressed": color === "random",
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Sparkles, {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Sparkles, {
                           size: 17,
                           strokeWidth: 1.6
                         }, undefined, false, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                           children: "Random"
                         }, undefined, false, undefined, this)
                       ]
                     }, undefined, true, undefined, this),
-                    /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                    /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                       type: "button",
                       className: `color-option ${color === "b" ? "is-selected" : ""}`,
                       onClick: () => setColor("b"),
                       "aria-pressed": color === "b",
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("img", {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("img", {
                           src: "/pieces/bK.svg",
                           alt: ""
                         }, undefined, false, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                           children: "Black"
                         }, undefined, false, undefined, this)
                       ]
@@ -27488,12 +27848,12 @@ function NewGameDialog({
                 }, undefined, true, undefined, this)
               ]
             }, undefined, true, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
               type: "button",
               className: "btn btn-ink btn-primary-ink setup-begin",
               onClick: () => onStart(selectedPersona, color),
               children: [
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Play, {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Play, {
                   size: 15,
                   strokeWidth: 2,
                   fill: "currentColor"
@@ -27501,47 +27861,47 @@ function NewGameDialog({
                 "Start game"
               ]
             }, undefined, true, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("p", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
               className: "setup-fineprint",
               children: "No clock. Finished games are saved in the Archive."
             }, undefined, false, undefined, this)
           ]
         }, undefined, true, undefined, this),
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
           className: "persona-list",
           role: "radiogroup",
           "aria-label": "Choose an opponent",
           children: [
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
               type: "button",
               role: "radio",
               "aria-checked": selectedPersona === "adaptive",
               className: `persona-row persona-row-adaptive ${selectedPersona === "adaptive" ? "is-selected" : ""}`,
               onClick: () => setSelectedPersona("adaptive"),
               children: [
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                   className: "persona-seal",
                   children: suggested.seal
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                   className: "persona-copy",
                   children: [
-                    /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                    /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                       className: "persona-eyebrow is-suggested",
                       children: [
                         suggested.title,
                         " · Suggested"
                       ]
                     }, undefined, true, undefined, this),
-                    /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("strong", {
+                    /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("strong", {
                       children: suggested.name
                     }, undefined, false, undefined, this),
-                    /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("small", {
+                    /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
                       children: suggested.blurb
                     }, undefined, false, undefined, this)
                   ]
                 }, undefined, true, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                   className: "persona-choice",
                   "aria-hidden": "true"
                 }, undefined, false, undefined, this)
@@ -27549,33 +27909,33 @@ function NewGameDialog({
             }, undefined, true, undefined, this),
             PERSONAS.map((persona) => {
               const selected = persona.id === selectedPersona;
-              return /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+              return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                 type: "button",
                 role: "radio",
                 "aria-checked": selected,
                 className: `persona-row ${selected ? "is-selected" : ""}`,
                 onClick: () => setSelectedPersona(persona.id),
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                     className: "persona-seal",
                     children: persona.seal
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                     className: "persona-copy",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                         className: "persona-eyebrow",
                         children: persona.title
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("strong", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("strong", {
                         children: persona.name
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("small", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
                         children: persona.blurb
                       }, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                     className: "persona-choice",
                     "aria-hidden": "true"
                   }, undefined, false, undefined, this)
@@ -27593,44 +27953,44 @@ function ResignDialog({
   onClose,
   onConfirm
 }) {
-  return /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Modal, {
+  return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Modal, {
     open,
     onClose,
     className: "resign-modal",
     labelledBy: "resign-title",
-    children: /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+    children: /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
       className: "resign-card",
       children: [
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Crest, {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Crest, {
           size: 44,
           piece: "bK"
         }, undefined, false, undefined, this),
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
           className: "eyebrow eyebrow-ink",
           children: "End game"
         }, undefined, false, undefined, this),
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("h2", {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("h2", {
           id: "resign-title",
           children: "Resign this game?"
         }, undefined, false, undefined, this),
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("p", {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
           children: "This counts as a loss. The game is saved in the Archive, and you can still review every move."
         }, undefined, false, undefined, this),
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
           className: "resign-actions",
           children: [
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
               type: "button",
               className: "btn btn-quiet-ink",
               onClick: onClose,
               children: "Keep playing"
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
               type: "button",
               className: "btn btn-danger",
               onClick: onConfirm,
               children: [
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Flag, {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Flag, {
                   size: 15,
                   strokeWidth: 1.8
                 }, undefined, false, undefined, this),
@@ -27657,34 +28017,34 @@ function PlayPage({
   onSaveGame,
   onOpenArchive
 }) {
-  const gameRef = import_react7.useRef(new Chess);
-  const gameIdRef = import_react7.useRef(uid("game"));
-  const createdAtRef = import_react7.useRef(new Date().toISOString());
-  const sessionRef = import_react7.useRef(0);
-  const movesRef = import_react7.useRef([]);
-  const statusRef = import_react7.useRef("playing");
-  const startingPersona = import_react7.useRef(suggestedPersona).current;
-  const personaRef = import_react7.useRef(startingPersona);
-  const playerColorRef = import_react7.useRef("w");
-  const sourceRef = import_react7.useRef(undefined);
-  const savedFinishedRef = import_react7.useRef(null);
-  const toastTimer = import_react7.useRef(null);
-  const [fen, setFen] = import_react7.useState(START_FEN);
-  const [moves, setMoves] = import_react7.useState([]);
-  const [playerColor, setPlayerColor] = import_react7.useState("w");
-  const [persona, setPersona] = import_react7.useState(startingPersona);
-  const [orientation, setOrientation] = import_react7.useState("w");
-  const [status, setStatus] = import_react7.useState("playing");
-  const [result, setResult] = import_react7.useState(null);
-  const [thinking, setThinking] = import_react7.useState(false);
-  const [hinting, setHinting] = import_react7.useState(false);
-  const [hint, setHint] = import_react7.useState(null);
-  const [setupOpen, setSetupOpen] = import_react7.useState(false);
-  const [resignOpen, setResignOpen] = import_react7.useState(false);
-  const [toast, setToast] = import_react7.useState(null);
-  const [sideTab, setSideTab] = import_react7.useState("coach");
-  const [source, setSource] = import_react7.useState(undefined);
-  const turn = import_react7.useMemo(() => {
+  const gameRef = import_react8.useRef(new Chess);
+  const gameIdRef = import_react8.useRef(uid("game"));
+  const createdAtRef = import_react8.useRef(new Date().toISOString());
+  const sessionRef = import_react8.useRef(0);
+  const movesRef = import_react8.useRef([]);
+  const statusRef = import_react8.useRef("playing");
+  const startingPersona = import_react8.useRef(suggestedPersona).current;
+  const personaRef = import_react8.useRef(startingPersona);
+  const playerColorRef = import_react8.useRef("w");
+  const sourceRef = import_react8.useRef(undefined);
+  const savedFinishedRef = import_react8.useRef(null);
+  const toastTimer = import_react8.useRef(null);
+  const [fen, setFen] = import_react8.useState(START_FEN);
+  const [moves, setMoves] = import_react8.useState([]);
+  const [playerColor, setPlayerColor] = import_react8.useState("w");
+  const [persona, setPersona] = import_react8.useState(startingPersona);
+  const [orientation, setOrientation] = import_react8.useState("w");
+  const [status, setStatus] = import_react8.useState("playing");
+  const [result, setResult] = import_react8.useState(null);
+  const [thinking, setThinking] = import_react8.useState(false);
+  const [hinting, setHinting] = import_react8.useState(false);
+  const [hint, setHint] = import_react8.useState(null);
+  const [setupOpen, setSetupOpen] = import_react8.useState(false);
+  const [resignOpen, setResignOpen] = import_react8.useState(false);
+  const [toast, setToast] = import_react8.useState(null);
+  const [sideTab, setSideTab] = import_react8.useState("coach");
+  const [source, setSource] = import_react8.useState(undefined);
+  const turn = import_react8.useMemo(() => {
     try {
       return new Chess(fen).turn();
     } catch {
@@ -27694,8 +28054,8 @@ function PlayPage({
   const playerToMove = status === "playing" && turn === playerColor;
   const boardInteractive = playerToMove && !thinking;
   const canUndo = status === "playing" && !thinking && moves.some((m) => m.color === playerColor);
-  const captured = import_react7.useMemo(() => capturedSummary(moves), [moves]);
-  import_react7.useEffect(() => {
+  const captured = import_react8.useMemo(() => capturedSummary(moves), [moves]);
+  import_react8.useEffect(() => {
     return () => {
       sessionRef.current += 1;
       if (toastTimer.current)
@@ -27865,8 +28225,8 @@ function PlayPage({
       requestAiMove(sessionNow);
     }
   }
-  const lastPlayNonce = import_react7.useRef(-1);
-  import_react7.useEffect(() => {
+  const lastPlayNonce = import_react8.useRef(-1);
+  import_react8.useEffect(() => {
     if (!playRequest || playRequest.nonce === lastPlayNonce.current)
       return;
     lastPlayNonce.current = playRequest.nonce;
@@ -28026,7 +28386,7 @@ function PlayPage({
       tags: Array.from(new Set(tags))
     };
   }
-  const getCoachFacts = import_react7.useCallback(async () => {
+  const getCoachFacts = import_react8.useCallback(async () => {
     const game = gameRef.current;
     const fenNow = game.fen();
     const history = movesRef.current;
@@ -28102,7 +28462,7 @@ function PlayPage({
     }
     return context;
   }, [profile.name]);
-  import_react7.useEffect(() => {
+  import_react8.useEffect(() => {
     if (!active)
       return;
     registerCoachContext(getCoachFacts);
@@ -28128,43 +28488,43 @@ function PlayPage({
   const topBar = barInfo(topColor);
   const bottomBar = barInfo(bottomColor);
   function PlayerBar({ info, position }) {
-    return /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+    return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
       className: `player-bar player-bar-${position} ${info.toMove ? "is-to-move" : ""}`,
       children: [
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
           className: "player-bar-left",
           children: [
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Monogram, {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Monogram, {
               letter: info.letter,
               tone: info.color === "w" ? "gold" : "ivory",
               size: 34
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+            /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
               className: "player-bar-copy",
               children: [
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("strong", {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("strong", {
                   children: info.name
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("small", {
+                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
                   children: info.sub
                 }, undefined, false, undefined, this)
               ]
             }, undefined, true, undefined, this)
           ]
         }, undefined, true, undefined, this),
-        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
           className: "player-bar-right",
           children: [
-            info.capturedList.length > 0 && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+            info.capturedList.length > 0 && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
               className: "captured-pieces",
               "aria-label": `Pieces captured by ${info.name}`,
               children: [
-                info.capturedList.map((piece, index) => /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("img", {
+                info.capturedList.map((piece, index) => /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("img", {
                   src: `/pieces/${info.capturedColor}${piece.toUpperCase()}.svg`,
                   alt: "",
                   draggable: false
                 }, `${piece}-${index}`, false, undefined, this)),
-                info.advantage > 0 && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                info.advantage > 0 && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                   className: "material-edge",
                   children: [
                     "+",
@@ -28173,18 +28533,18 @@ function PlayPage({
                 }, undefined, true, undefined, this)
               ]
             }, undefined, true, undefined, this),
-            info.toMove && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+            info.toMove && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
               className: "turn-pill",
-              children: info.isThinking ? /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(jsx_dev_runtime5.Fragment, {
+              children: info.isThinking ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(jsx_dev_runtime6.Fragment, {
                 children: [
                   "Thinking",
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                     className: "thinking-dots small",
                     "aria-hidden": "true",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("i", {}, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("i", {}, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("i", {}, undefined, false, undefined, this)
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("i", {}, undefined, false, undefined, this),
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("i", {}, undefined, false, undefined, this),
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("i", {}, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this)
                 ]
@@ -28212,44 +28572,44 @@ function PlayPage({
   const hasPlayerMove = moves.some((move) => move.color === playerColor);
   const quickPrompts = moves.length === 0 ? ["What should I do first?", "How do I stop blundering?"] : hasPlayerMove ? ["What is my plan here?", "Was my last move good?", "What is my opponent threatening?"] : ["What is my plan here?", "What is my opponent threatening?"];
   const intro = "Ask about this position. I check with the engine before I answer.";
-  return /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
     className: "page play-page",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("header", {
+      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("header", {
         className: "play-heading",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
             children: [
-              /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                 className: "eyebrow",
                 children: "Play"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("h1", {
+              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("h1", {
                 children: "Play a game."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
             className: "play-heading-meta",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                 className: "meta-pill",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                     className: `side-swatch side-swatch-${playerColor}`
                   }, undefined, false, undefined, this),
                   "You are ",
                   playerColor === "w" ? "White" : "Black"
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                 className: "meta-pill",
                 children: [
                   "vs ",
                   persona.name
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                 className: "meta-pill",
                 title: "Your estimated playing level. It changes after every finished game.",
                 children: [
@@ -28257,7 +28617,7 @@ function PlayPage({
                   model.estimatedStrength
                 ]
               }, undefined, true, undefined, this),
-              source && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+              source && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                 className: "meta-pill meta-pill-source",
                 children: source
               }, undefined, false, undefined, this)
@@ -28265,21 +28625,21 @@ function PlayPage({
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
         className: "play-layout",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("section", {
+          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("section", {
             className: "play-board-col",
             "aria-label": "Game board",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                 className: "board-stage",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(PlayerBar, {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(PlayerBar, {
                     info: topBar,
                     position: "top"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(ChessBoard, {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ChessBoard, {
                     fen,
                     orientation,
                     interactive: boardInteractive,
@@ -28289,27 +28649,27 @@ function PlayPage({
                     arrows: hintArrows,
                     label: "Play chess against the computer"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(PlayerBar, {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(PlayerBar, {
                     info: bottomBar,
                     position: "bottom"
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              hint && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+              hint && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                 className: "hint-strip",
                 role: "status",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Lightbulb, {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Lightbulb, {
                     size: 15,
                     strokeWidth: 1.8
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                     children: [
                       "Hint: ",
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("strong", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("strong", {
                         children: hint.san
                       }, undefined, false, undefined, this),
-                      hint.line ? /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("em", {
+                      hint.line ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("em", {
                         children: [
                           " · line ",
                           hint.line
@@ -28317,7 +28677,7 @@ function PlayPage({
                       }, undefined, true, undefined, this) : null
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("small", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
                     children: [
                       "Eval ",
                       hint.evalText
@@ -28325,20 +28685,20 @@ function PlayPage({
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              status === "over" && result && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+              status === "over" && result && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                 className: `result-banner result-banner-${result.outcome}`,
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "result-seal",
-                    children: /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Crest, {
+                    children: /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Crest, {
                       size: 46,
                       piece: result.outcome === "win" ? "wK" : result.outcome === "loss" ? "bK" : "wN"
                     }, undefined, false, undefined, this)
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "result-banner-copy",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                         className: "eyebrow",
                         children: [
                           result.eyebrow,
@@ -28346,10 +28706,10 @@ function PlayPage({
                           result.reason
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("h3", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("h3", {
                         children: result.title
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("p", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
                         children: [
                           "Saved to the Archive. Your level estimate is now about ",
                           model.estimatedStrength,
@@ -28363,22 +28723,22 @@ function PlayPage({
                       }, undefined, true, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "result-banner-actions",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         className: "btn btn-primary btn-small",
                         onClick: () => onOpenArchive(gameIdRef.current, true),
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(ScanSearch, {
+                          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ScanSearch, {
                             size: 15,
                             strokeWidth: 1.8
                           }, undefined, false, undefined, this),
                           "Review game"
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         className: "btn btn-ghost btn-small",
                         onClick: () => setSetupOpen(true),
@@ -28388,45 +28748,45 @@ function PlayPage({
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                 className: "board-actions",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "board-actions-group",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         className: "btn btn-tool",
                         onClick: () => void handleHint(),
                         disabled: !playerToMove || thinking || hinting,
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Lightbulb, {
+                          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Lightbulb, {
                             size: 15,
                             strokeWidth: 1.7
                           }, undefined, false, undefined, this),
                           hinting ? "Looking…" : "Hint"
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         className: "btn btn-tool",
                         onClick: handleUndo,
                         disabled: !canUndo,
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(RotateCcw, {
+                          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(RotateCcw, {
                             size: 14,
                             strokeWidth: 1.7
                           }, undefined, false, undefined, this),
                           "Undo"
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         className: "btn btn-tool",
                         onClick: () => setOrientation((o) => o === "w" ? "b" : "w"),
                         title: "Flip the board",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(ArrowLeftRight, {
+                          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ArrowLeftRight, {
                             size: 14,
                             strokeWidth: 1.7
                           }, undefined, false, undefined, this),
@@ -28435,28 +28795,28 @@ function PlayPage({
                       }, undefined, true, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "board-actions-group",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         className: "btn btn-tool btn-tool-danger",
                         onClick: () => setResignOpen(true),
                         disabled: status !== "playing",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Flag, {
+                          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Flag, {
                             size: 14,
                             strokeWidth: 1.7
                           }, undefined, false, undefined, this),
                           "Resign"
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         className: "btn btn-outline-gold",
                         onClick: () => setSetupOpen(true),
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Swords, {
+                          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Swords, {
                             size: 15,
                             strokeWidth: 1.7
                           }, undefined, false, undefined, this),
@@ -28469,19 +28829,19 @@ function PlayPage({
               }, undefined, true, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("aside", {
+          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("aside", {
             className: "study-panel",
             "aria-label": "Coach and moves",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                 className: "panel-tabs",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "panel-tab-buttons",
                     role: "tablist",
                     "aria-label": "Side panel",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         role: "tab",
                         "aria-selected": sideTab === "coach",
@@ -28489,7 +28849,7 @@ function PlayPage({
                         onClick: () => setSideTab("coach"),
                         children: "Coach"
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         role: "tab",
                         "aria-selected": sideTab === "scoresheet",
@@ -28499,12 +28859,12 @@ function PlayPage({
                       }, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(ModelBadge, {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ModelBadge, {
                     status: coachStatus
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              sideTab === "coach" ? /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(CoachChat, {
+              sideTab === "coach" ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(CoachChat, {
                 messages: chat,
                 loading: chatLoading,
                 status: coachStatus,
@@ -28513,17 +28873,17 @@ function PlayPage({
                 quickPrompts,
                 placeholder: "Ask about this position…",
                 loadingText: "Checking the engine…"
-              }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+              }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                 className: "scoresheet",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "scoresheet-head",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                         className: "eyebrow eyebrow-gold",
                         children: "Moves"
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("small", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
                         children: [
                           "vs ",
                           persona.name,
@@ -28533,44 +28893,44 @@ function PlayPage({
                       }, undefined, true, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  moves.length === 0 ? /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  moves.length === 0 ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "scoresheet-empty",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Crest, {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Crest, {
                         size: 38,
                         piece: "bN"
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("p", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
                         children: "No moves yet. White moves first."
                       }, undefined, false, undefined, this)
                     ]
-                  }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "scoresheet-rows",
-                    children: groupedMoves.map((row) => /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                    children: groupedMoves.map((row) => /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                       className: "scoresheet-row",
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                           className: "scoresheet-number",
                           children: [
                             row.number,
                             "."
                           ]
                         }, undefined, true, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                           className: "scoresheet-move",
                           children: row.whiteIndex !== null ? moves[row.whiteIndex].san : ""
                         }, undefined, false, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                           className: "scoresheet-move",
                           children: row.blackIndex !== null ? moves[row.blackIndex].san : ""
                         }, undefined, false, undefined, this)
                       ]
                     }, row.number, true, undefined, this))
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                     className: "scoresheet-foot",
                     children: [
-                      status === "over" && result && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("span", {
+                      status === "over" && result && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
                         className: "scoresheet-result",
                         children: [
                           result.result.replace("1/2-1/2", "½–½").replace("1-0", "1–0").replace("0-1", "0–1"),
@@ -28578,13 +28938,13 @@ function PlayPage({
                           result.reason
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
                         className: "btn btn-quiet-ink btn-small",
                         onClick: copyScoresheet,
                         disabled: moves.length === 0,
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(Copy, {
+                          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Copy, {
                             size: 14,
                             strokeWidth: 1.7
                           }, undefined, false, undefined, this),
@@ -28599,19 +28959,19 @@ function PlayPage({
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      toast && /* @__PURE__ */ jsx_dev_runtime5.jsxDEV("div", {
+      toast && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
         className: "toast",
         role: "status",
         children: toast
       }, undefined, false, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(NewGameDialog, {
+      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(NewGameDialog, {
         open: setupOpen,
         onClose: () => setSetupOpen(false),
         currentColor: playerColor,
         suggested: suggestedPersona,
         onStart: (opponentId, color) => startGame({ opponentId, color })
       }, undefined, false, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime5.jsxDEV(ResignDialog, {
+      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ResignDialog, {
         open: resignOpen,
         onClose: () => setResignOpen(false),
         onConfirm: handleResign
@@ -28621,8 +28981,8 @@ function PlayPage({
 }
 
 // src/pages/StudyPage.tsx
-var import_react8 = __toESM(require_react(), 1);
-var jsx_dev_runtime6 = __toESM(require_jsx_dev_runtime(), 1);
+var import_react9 = __toESM(require_react(), 1);
+var jsx_dev_runtime7 = __toESM(require_jsx_dev_runtime(), 1);
 var PUZZLES2 = puzzles_default;
 function puzzlesInFilter(filter) {
   return filter === "all" ? [...PUZZLES2].sort((a, b) => a.rating - b.rating) : PUZZLES2.filter((p) => p.motif === filter);
@@ -28679,18 +29039,18 @@ function PuzzleStage({
   onNext,
   onReadPattern
 }) {
-  const [fen, setFen] = import_react8.useState(puzzle.fen);
-  const [lastMove, setLastMove] = import_react8.useState(null);
-  const [stepIndex, setStepIndex] = import_react8.useState(0);
-  const [phase, setPhase] = import_react8.useState("solving");
-  const [missed, setMissed] = import_react8.useState(0);
-  const [hintLevel, setHintLevel] = import_react8.useState(0);
-  const [wrongHighlights, setWrongHighlights] = import_react8.useState([]);
-  const timers = import_react8.useRef([]);
-  const penalized = import_react8.useRef(false);
-  const solvedOnce = import_react8.useRef(false);
+  const [fen, setFen] = import_react9.useState(puzzle.fen);
+  const [lastMove, setLastMove] = import_react9.useState(null);
+  const [stepIndex, setStepIndex] = import_react9.useState(0);
+  const [phase, setPhase] = import_react9.useState("solving");
+  const [missed, setMissed] = import_react9.useState(0);
+  const [hintLevel, setHintLevel] = import_react9.useState(0);
+  const [wrongHighlights, setWrongHighlights] = import_react9.useState([]);
+  const timers = import_react9.useRef([]);
+  const penalized = import_react9.useRef(false);
+  const solvedOnce = import_react9.useRef(false);
   const wasSolvedBefore = Boolean(results[puzzle.id]?.solved);
-  import_react8.useEffect(() => {
+  import_react9.useEffect(() => {
     return () => {
       for (const timer of timers.current)
         window.clearTimeout(timer);
@@ -28796,7 +29156,7 @@ function PuzzleStage({
     ...wrongHighlights,
     ...hintLevel >= 1 && expectedSquares && phase === "solving" ? [{ square: expectedSquares.from, tone: "hint" }] : []
   ];
-  const inCheck = import_react8.useMemo(() => {
+  const inCheck = import_react9.useMemo(() => {
     try {
       return new Chess(fen).isCheck();
     } catch {
@@ -28807,22 +29167,22 @@ function PuzzleStage({
   const sideName = puzzle.solverColor === "w" ? "White" : "Black";
   const motif = MOTIFS[puzzle.motif];
   const lesson = lessonById(motif.lessonId);
-  return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
     className: "puzzle-layout",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
         className: "puzzle-board-col",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "board-bar",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 className: "board-bar-side",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "side-dot"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     children: [
                       "You are ",
                       sideName
@@ -28830,14 +29190,14 @@ function PuzzleStage({
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 className: "board-bar-meta",
                 children: [
-                  inCheck && !solved && phase === "solving" ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  inCheck && !solved && phase === "solving" ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "check-flag",
                     children: "Check"
                   }, undefined, false, undefined, this) : null,
-                  missed > 0 && !solved ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  missed > 0 && !solved ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "miss-flag",
                     children: [
                       missed,
@@ -28845,7 +29205,7 @@ function PuzzleStage({
                       missed === 1 ? "" : "es"
                     ]
                   }, undefined, true, undefined, this) : null,
-                  wasSolvedBefore && !solved ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  wasSolvedBefore && !solved ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "review-flag",
                     children: "Replay"
                   }, undefined, false, undefined, this) : null
@@ -28853,7 +29213,7 @@ function PuzzleStage({
               }, undefined, true, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ChessBoard, {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ChessBoard, {
             fen,
             orientation: puzzle.solverColor,
             interactive: phase === "solving",
@@ -28864,12 +29224,12 @@ function PuzzleStage({
             highlights,
             label: `${motif.label} puzzle. ${sideName} to move.`
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "board-tools",
             children: [
-              !solved ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(jsx_dev_runtime6.Fragment, {
+              !solved ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(jsx_dev_runtime7.Fragment, {
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                     type: "button",
                     className: "btn btn-tool",
                     onClick: () => {
@@ -28879,20 +29239,20 @@ function PuzzleStage({
                     },
                     disabled: phase !== "solving" || hintLevel >= 2,
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Lightbulb, {
+                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(Lightbulb, {
                         size: 15,
                         strokeWidth: 1.7
                       }, undefined, false, undefined, this),
                       hintLevel === 0 ? "Hint" : hintLevel === 1 ? "Show the move" : "Hint shown"
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                     type: "button",
                     className: "btn btn-tool",
                     onClick: resetStage,
                     disabled: phase === "replying",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(RotateCcw, {
+                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(RotateCcw, {
                         size: 14,
                         strokeWidth: 1.7
                       }, undefined, false, undefined, this),
@@ -28900,17 +29260,17 @@ function PuzzleStage({
                     ]
                   }, undefined, true, undefined, this)
                 ]
-              }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "solved-tool-note",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Check, {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(Check, {
                     size: 15,
                     strokeWidth: 2.2
                   }, undefined, false, undefined, this),
                   " Pattern found."
                 ]
               }, undefined, true, undefined, this),
-              hintText && !solved && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              hintText && !solved && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "hint-text",
                 children: hintText
               }, undefined, false, undefined, this)
@@ -28918,19 +29278,19 @@ function PuzzleStage({
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("aside", {
+      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("aside", {
         className: `puzzle-sheet ${solved ? "is-solved" : ""}`,
         children: [
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "puzzle-sheet-head",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "eyebrow eyebrow-ink",
                     children: "Puzzle"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "puzzle-rating",
                     children: [
                       "About ",
@@ -28940,104 +29300,104 @@ function PuzzleStage({
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "motif-badge",
                 children: motif.label
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "puzzle-prompt",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "puzzle-turn",
                 children: [
                   sideName,
                   " to move."
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("h2", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("h2", {
                 children: motif.goal
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          phase === "wrong" && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          phase === "wrong" && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "puzzle-feedback wrong",
             role: "status",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("strong", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("strong", {
                 children: "Not quite."
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 children: motif.family === "Checkmates" ? "Count the king’s escape squares, then try again." : "Look at every check and capture, then try again."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          solved && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(jsx_dev_runtime6.Fragment, {
+          solved && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(jsx_dev_runtime7.Fragment, {
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 className: "solved-stamp",
                 "aria-label": "Solved",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     children: "Solved"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
                     children: missed === 0 ? "first try" : missed === 1 ? "one miss" : `${missed} misses`
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 className: "puzzle-lesson",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "eyebrow eyebrow-ink",
                     children: "Pattern"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("h3", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("h3", {
                     children: motif.label
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
                     children: lesson?.summary
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                     className: "solution-line",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                         children: "Solution"
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("code", {
+                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("code", {
                         children: formatLineSans(puzzle)
                       }, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
                     className: "puzzle-takeaway",
                     children: lesson?.keyPoints[0]
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 className: "puzzle-actions",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                     type: "button",
                     className: "btn btn-ink btn-primary-ink",
                     onClick: onNext,
                     children: [
                       "Next puzzle ",
-                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ArrowRight, {
+                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ArrowRight, {
                         size: 15,
                         strokeWidth: 1.8
                       }, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                     type: "button",
                     className: "btn btn-quiet-ink",
                     onClick: onReadPattern,
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(BookOpen, {
+                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(BookOpen, {
                         size: 15,
                         strokeWidth: 1.7
                       }, undefined, false, undefined, this),
@@ -29048,29 +29408,29 @@ function PuzzleStage({
               }, undefined, true, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          !solved && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          !solved && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "puzzle-guidance",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
                 children: motif.family === "Checkmates" ? "Check every check first. Then count the king’s escape squares." : "Look for checks, captures, and pieces that attack two things at once."
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
                 className: "puzzle-guidance-soft",
                 children: "Stuck? Press Hint for a small clue. Press it again to see the move."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "puzzle-source",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 children: [
                   "From Lichess puzzle #",
                   puzzle.sourceId,
                   " (CC0)"
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 children: puzzle.line.length === 1 ? "One move" : `${Math.ceil(puzzle.line.length / 2)} moves`
               }, undefined, false, undefined, this)
             ]
@@ -29089,37 +29449,37 @@ function Handbook({
   const lesson = lessonById(lessonId) ?? LESSONS[0];
   const index = LESSONS.findIndex((l) => l.id === lesson.id);
   const nextLesson = LESSONS[(index + 1) % LESSONS.length];
-  return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
     className: "handbook-layout",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("nav", {
+      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("nav", {
         className: "handbook-index",
         "aria-label": "Short lessons",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
             className: "eyebrow",
             children: "Short lessons"
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
             className: "handbook-index-note",
             children: "Each lesson takes 2 to 4 minutes. Read one, then practise it."
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "handbook-list",
-            children: LESSONS.map((item) => /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+            children: LESSONS.map((item) => /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
               type: "button",
               className: `handbook-item ${item.id === lesson.id ? "is-active" : ""}`,
               onClick: () => onSelect(item.id),
               children: [
-                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                   className: "handbook-item-cat",
                   children: item.category
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                   className: "handbook-item-title",
                   children: item.title
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                   className: "handbook-item-min",
                   children: [
                     item.readMinutes,
@@ -29131,13 +29491,13 @@ function Handbook({
           }, undefined, false, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("article", {
+      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("article", {
         className: "reading-sheet",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "reading-head",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "eyebrow eyebrow-ink",
                 children: [
                   lesson.category,
@@ -29146,32 +29506,32 @@ function Handbook({
                   " minute read"
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("h1", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("h1", {
                 children: lesson.title
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
                 className: "reading-subtitle",
                 children: lesson.subtitle
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "reading-body",
             children: [
-              lesson.body.map((paragraph, i) => /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
+              lesson.body.map((paragraph, i) => /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
                 children: paragraph
               }, i, false, undefined, this)),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 className: "reading-points",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "eyebrow eyebrow-ink",
                     children: "Key points"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("ul", {
-                    children: lesson.keyPoints.map((point) => /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("li", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("ul", {
+                    children: lesson.keyPoints.map((point) => /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("li", {
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                           className: "ink-gem",
                           children: "◆"
                         }, undefined, false, undefined, this),
@@ -29183,33 +29543,33 @@ function Handbook({
               }, undefined, true, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "reading-actions",
             children: [
-              lesson.motif ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+              lesson.motif ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                 type: "button",
                 className: "btn btn-ink btn-primary-ink",
                 onClick: () => onPractise(lesson.motif),
                 children: [
                   "Practise this pattern ",
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ArrowRight, {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ArrowRight, {
                     size: 15,
                     strokeWidth: 1.8
                   }, undefined, false, undefined, this)
                 ]
-              }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+              }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                 type: "button",
                 className: "btn btn-ink btn-primary-ink",
                 onClick: onBackToTactics,
                 children: [
                   "Back to puzzles ",
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ArrowRight, {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ArrowRight, {
                     size: 15,
                     strokeWidth: 1.8
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                 type: "button",
                 className: "btn btn-quiet-ink",
                 onClick: () => onSelect(nextLesson.id),
@@ -29217,7 +29577,7 @@ function Handbook({
                   "Next lesson: ",
                   nextLesson.title,
                   " ",
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(ChevronRight, {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ChevronRight, {
                     size: 15,
                     strokeWidth: 1.8
                   }, undefined, false, undefined, this)
@@ -29240,12 +29600,12 @@ function StudyPage({
   onLessonRead,
   registerCoachContext
 }) {
-  const [tab, setTab] = import_react8.useState("tactics");
-  const [filter, setFilter] = import_react8.useState("focus");
-  const [currentId, setCurrentId] = import_react8.useState(() => pickFocusPuzzle(model, progress).id);
-  const [lessonId, setLessonId] = import_react8.useState(LESSONS[0].id);
-  const [stageNonce, setStageNonce] = import_react8.useState(0);
-  const lastIntentRef = import_react8.useRef(-1);
+  const [tab, setTab] = import_react9.useState("tactics");
+  const [filter, setFilter] = import_react9.useState("focus");
+  const [currentId, setCurrentId] = import_react9.useState(() => pickFocusPuzzle(model, progress).id);
+  const [lessonId, setLessonId] = import_react9.useState(LESSONS[0].id);
+  const [stageNonce, setStageNonce] = import_react9.useState(0);
+  const lastIntentRef = import_react9.useRef(-1);
   const puzzle = PUZZLES2.find((p) => p.id === currentId) ?? PUZZLES2[0];
   const lesson = lessonById(lessonId) ?? LESSONS[0];
   const solvedCount = Object.values(progress.puzzleResults).filter((r) => r.solved).length;
@@ -29256,7 +29616,7 @@ function StudyPage({
     }
     return firstPuzzleFor(next, progress.puzzleResults, afterId);
   }
-  import_react8.useEffect(() => {
+  import_react9.useEffect(() => {
     if (!intent || intent.nonce === lastIntentRef.current)
       return;
     lastIntentRef.current = intent.nonce;
@@ -29286,11 +29646,11 @@ function StudyPage({
     setTab("handbook");
     setLessonId(MOTIFS[puzzle.motif].lessonId);
   }
-  import_react8.useEffect(() => {
+  import_react9.useEffect(() => {
     if (tab === "handbook")
       onLessonRead(lesson.id);
   }, [tab, lesson.id, onLessonRead]);
-  import_react8.useEffect(() => {
+  import_react9.useEffect(() => {
     registerCoachContext(async () => {
       const weaknessLine = model.weaknessList.slice(0, 3).map((item) => `${item.label} (${item.reason})`).join(" ");
       if (tab === "tactics") {
@@ -29320,58 +29680,58 @@ function StudyPage({
     setCurrentId(firstPuzzleFor(motif, progress.puzzleResults).id);
     setStageNonce((n) => n + 1);
   }
-  return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
     className: "page study-page",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("header", {
+      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("header", {
         className: "page-heading study-heading",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "eyebrow",
                 children: "Practice"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("h1", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("h1", {
                 children: "Tactics practice"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
                 children: "Puzzles target your weakest patterns at a fair difficulty. A wrong move costs nothing: try again, or press Hint for a small clue."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "study-stats",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 className: "stat-block",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "stat-label",
                     children: "Puzzle rating"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("strong", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("strong", {
                     children: progress.puzzleRating
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
                     children: "local estimate, not an official rating"
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "stat-rule"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
                 className: "stat-block",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                     className: "stat-label",
                     children: "Solved"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("strong", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("strong", {
                     children: [
                       solvedCount,
-                      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                         className: "stat-of",
                         children: [
                           "/",
@@ -29380,7 +29740,7 @@ function StudyPage({
                       }, undefined, true, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
                     children: "across nine patterns"
                   }, undefined, false, undefined, this)
                 ]
@@ -29389,12 +29749,12 @@ function StudyPage({
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
         className: "study-tabs",
         role: "tablist",
         "aria-label": "Practice",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
             type: "button",
             role: "tab",
             "aria-selected": tab === "tactics",
@@ -29402,7 +29762,7 @@ function StudyPage({
             onClick: () => setTab("tactics"),
             children: "Puzzles"
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
             type: "button",
             role: "tab",
             "aria-selected": tab === "handbook",
@@ -29410,37 +29770,37 @@ function StudyPage({
             onClick: () => setTab("handbook"),
             children: "Short lessons"
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
             className: "study-tab-note",
             children: tab === "tactics" ? filter === "focus" ? "Picked for your weakest patterns." : "Easiest first." : "Twelve short lessons. No filler."
           }, undefined, false, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      tab === "tactics" ? /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(jsx_dev_runtime6.Fragment, {
+      tab === "tactics" ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(jsx_dev_runtime7.Fragment, {
         children: [
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "motif-filters",
             role: "group",
             "aria-label": "Choose puzzle target",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                 type: "button",
                 className: `motif-chip ${filter === "focus" ? "is-active" : ""}`,
                 onClick: () => chooseFilter("focus"),
                 children: [
                   "For you ",
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
                     children: model.focus.short
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                 type: "button",
                 className: `motif-chip ${filter === "all" ? "is-active" : ""}`,
                 onClick: () => chooseFilter("all"),
                 children: [
                   "All ",
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
                     children: [
                       solvedCount,
                       "/",
@@ -29452,14 +29812,14 @@ function StudyPage({
               MOTIF_ORDER.map((key) => {
                 const list = PUZZLES2.filter((p) => p.motif === key);
                 const solved = list.filter((p) => progress.puzzleResults[p.id]?.solved).length;
-                return /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+                return /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                   type: "button",
                   className: `motif-chip ${filter === key ? "is-active" : ""} ${solved === list.length ? "is-complete" : ""}`,
                   onClick: () => chooseFilter(key),
                   children: [
                     MOTIFS[key].label,
                     " ",
-                    /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("small", {
+                    /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
                       children: [
                         solved,
                         "/",
@@ -29471,23 +29831,23 @@ function StudyPage({
               })
             ]
           }, undefined, true, undefined, this),
-          filter === "focus" && /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          filter === "focus" && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "focus-strip",
             role: "note",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "eyebrow eyebrow-gold",
                 children: "Target pattern"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("strong", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("strong", {
                 children: MOTIFS[puzzle.motif].label
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 children: reasonForMotif(model, puzzle.motif)
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(PuzzleStage, {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(PuzzleStage, {
             puzzle,
             results: progress.puzzleResults,
             onMiss: onPuzzleMiss,
@@ -29496,15 +29856,15 @@ function StudyPage({
             onNext: goNextPuzzle,
             onReadPattern: openPatternForCurrent
           }, `${puzzle.id}-${stageNonce}`, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
             className: "study-next-row",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
                 type: "button",
                 className: "text-link",
                 onClick: openPatternForCurrent,
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(BookOpen, {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(BookOpen, {
                     size: 15,
                     strokeWidth: 1.7
                   }, undefined, false, undefined, this),
@@ -29512,10 +29872,10 @@ function StudyPage({
                   MOTIFS[puzzle.motif].label.toLowerCase()
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
                 className: "study-next-hint",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Sparkles, {
+                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(Sparkles, {
                     size: 14,
                     strokeWidth: 1.6
                   }, undefined, false, undefined, this),
@@ -29525,7 +29885,7 @@ function StudyPage({
             ]
           }, undefined, true, undefined, this)
         ]
-      }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime6.jsxDEV(Handbook, {
+      }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(Handbook, {
         lessonId: lesson.id,
         onSelect: (id) => setLessonId(id),
         onPractise: practiseMotif,
@@ -29536,8 +29896,8 @@ function StudyPage({
 }
 
 // src/pages/OpeningsPage.tsx
-var import_react9 = __toESM(require_react(), 1);
-var jsx_dev_runtime7 = __toESM(require_jsx_dev_runtime(), 1);
+var import_react10 = __toESM(require_react(), 1);
+var jsx_dev_runtime8 = __toESM(require_jsx_dev_runtime(), 1);
 function OpeningsPage({
   progress,
   model,
@@ -29548,11 +29908,11 @@ function OpeningsPage({
   onOpenHandbook,
   onOpenArchive
 }) {
-  const [selectedId, setSelectedId] = import_react9.useState(() => model.recommendedOpening.openingId);
-  const [ply, setPly] = import_react9.useState(0);
-  const lastIntentRef = import_react9.useRef(-1);
+  const [selectedId, setSelectedId] = import_react10.useState(() => model.recommendedOpening.openingId);
+  const [ply, setPly] = import_react10.useState(0);
+  const lastIntentRef = import_react10.useRef(-1);
   const opening = OPENINGS.find((o) => o.id === selectedId) ?? OPENINGS[0];
-  const steps = import_react9.useMemo(() => buildSanLine(opening.moves), [opening]);
+  const steps = import_react10.useMemo(() => buildSanLine(opening.moves), [opening]);
   const safePly = Math.max(0, Math.min(steps.length, ply));
   const currentStep = safePly > 0 ? steps[safePly - 1] : null;
   const currentIdea = currentStep ? opening.moveIdeas[safePly - 1] ?? "" : "";
@@ -29561,7 +29921,7 @@ function OpeningsPage({
   const studiedCount = OPENINGS.filter((o) => progress.openingsStudied.includes(o.id)).length;
   const stat = model.openingStats.find((item) => item.openingId === opening.id);
   const recommended = model.recommendedOpening.openingId === opening.id;
-  import_react9.useEffect(() => {
+  import_react10.useEffect(() => {
     if (!intent || intent.nonce === lastIntentRef.current)
       return;
     lastIntentRef.current = intent.nonce;
@@ -29570,7 +29930,7 @@ function OpeningsPage({
       setPly(0);
     }
   }, [intent]);
-  import_react9.useEffect(() => {
+  import_react10.useEffect(() => {
     registerCoachContext(async () => {
       const lineSoFar = steps.slice(0, safePly).map((s) => s.san).join(" ") || "starting position";
       const gameLine = stat ? stat.played > 0 ? `The player has played this opening in ${stat.played} saved game${stat.played === 1 ? "" : "s"}.${stat.avgLoss !== null ? ` In the first 10 moves of reviewed games, the player's moves lost about ${stat.avgLoss.toFixed(2)} pawns per move with ${stat.openingErrors} error${stat.openingErrors === 1 ? "" : "s"}.` : ""}` : "The player has not played this opening in a saved game yet." : "";
@@ -29595,37 +29955,37 @@ function OpeningsPage({
     });
   }
   const stepLabel = currentStep ? `${Math.floor((safePly - 1) / 2) + 1}${currentStep.color === "w" ? "." : "…"} ${currentStep.san}` : "";
-  return /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
     className: "page openings-page",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("header", {
+      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("header", {
         className: "page-heading openings-heading",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
             children: [
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                 className: "eyebrow",
                 children: "Openings"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("h1", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h1", {
                 children: "Openings"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                 children: "Four openings are enough to start. Learn the idea behind each move. The one marked for you follows your games and your side."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
             className: "repertoire-count",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                 className: "stat-label",
                 children: "Studied"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("strong", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
                 children: [
                   studiedCount,
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                     className: "stat-of",
                     children: [
                       "/",
@@ -29634,23 +29994,23 @@ function OpeningsPage({
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
                 children: "openings marked as studied"
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
         className: "opening-layout",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("nav", {
+          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("nav", {
             className: "repertoire-list",
             "aria-label": "Openings",
-            children: ["w", "b"].map((side) => /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+            children: ["w", "b"].map((side) => /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
               className: "repertoire-group",
               children: [
-                /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                   className: "eyebrow",
                   children: side === "w" ? "As White" : "As Black"
                 }, undefined, false, undefined, this),
@@ -29658,35 +30018,35 @@ function OpeningsPage({
                   const isActive = item.id === opening.id;
                   const isStudied = progress.openingsStudied.includes(item.id);
                   const isRecommended = model.recommendedOpening.openingId === item.id;
-                  return /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                  return /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                     type: "button",
                     className: `repertoire-item ${isActive ? "is-active" : ""}`,
                     onClick: () => chooseOpening(item.id),
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                         className: "repertoire-item-number",
                         children: item.number
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                         className: "repertoire-item-copy",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("strong", {
+                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
                             children: item.name
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
+                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
                             children: item.vs
                           }, undefined, false, undefined, this)
                         ]
                       }, undefined, true, undefined, this),
-                      isRecommended && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                      isRecommended && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                         className: "repertoire-for-you",
                         children: "For you"
                       }, undefined, false, undefined, this),
-                      isStudied && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                      isStudied && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                         className: "repertoire-check",
                         title: "Marked as studied",
                         "aria-label": "Marked as studied",
-                        children: /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(Check, {
+                        children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(Check, {
                           size: 13,
                           strokeWidth: 2.4
                         }, undefined, false, undefined, this)
@@ -29697,15 +30057,15 @@ function OpeningsPage({
               ]
             }, side, true, undefined, this))
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
             className: "opening-board-col",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "opening-board-head",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                         className: "eyebrow",
                         children: [
                           opening.side === "w" ? "White" : "Black",
@@ -29713,42 +30073,42 @@ function OpeningsPage({
                           opening.difficulty
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("h2", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h2", {
                         children: opening.name
                       }, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                     className: "opening-nav",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                         type: "button",
                         className: "icon-btn",
                         onClick: () => setPly(0),
                         disabled: safePly === 0,
                         "aria-label": "Go to the starting position",
-                        children: /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ChevronsLeft, {
+                        children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChevronsLeft, {
                           size: 17,
                           strokeWidth: 1.7
                         }, undefined, false, undefined, this)
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                         type: "button",
                         className: "icon-btn",
                         onClick: () => setPly(Math.max(0, safePly - 1)),
                         disabled: safePly === 0,
                         "aria-label": "Previous move",
-                        children: /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ChevronLeft, {
+                        children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChevronLeft, {
                           size: 18,
                           strokeWidth: 1.7
                         }, undefined, false, undefined, this)
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                         className: "ply-counter",
                         children: [
                           safePly === 0 ? "Start" : `Move ${Math.ceil(safePly / 2)}`,
                           " ",
-                          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("small", {
+                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
                             children: [
                               "· ",
                               Math.ceil(safePly / 2),
@@ -29758,24 +30118,24 @@ function OpeningsPage({
                           }, undefined, true, undefined, this)
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                         type: "button",
                         className: "icon-btn",
                         onClick: () => setPly(Math.min(steps.length, safePly + 1)),
                         disabled: safePly >= steps.length,
                         "aria-label": "Next move",
-                        children: /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ChevronRight, {
+                        children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChevronRight, {
                           size: 18,
                           strokeWidth: 1.7
                         }, undefined, false, undefined, this)
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                         type: "button",
                         className: "icon-btn",
                         onClick: () => setPly(steps.length),
                         disabled: safePly >= steps.length,
                         "aria-label": "Go to the end of the line",
-                        children: /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ChevronsRight, {
+                        children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChevronsRight, {
                           size: 17,
                           strokeWidth: 1.7
                         }, undefined, false, undefined, this)
@@ -29784,7 +30144,7 @@ function OpeningsPage({
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(ChessBoard, {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChessBoard, {
                 fen,
                 orientation: opening.side,
                 interactive: false,
@@ -29792,26 +30152,26 @@ function OpeningsPage({
                 arrows: currentStep ? [{ from: currentStep.from, to: currentStep.to, color: "gold" }] : [],
                 label: `${opening.name} line preview`
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "line-moves",
                 "aria-label": "Line moves",
-                children: pairs.map((pair) => /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+                children: pairs.map((pair) => /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                   className: "line-pair",
                   children: [
-                    /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                    /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                       className: "line-number",
                       children: [
                         pair.number,
                         "."
                       ]
                     }, undefined, true, undefined, this),
-                    pair.white && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                    pair.white && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                       type: "button",
                       className: `line-move ${safePly === pair.white.stepIndex + 1 ? "is-active" : ""}`,
                       onClick: () => setPly(pair.white.stepIndex + 1),
                       children: pair.white.san
                     }, undefined, false, undefined, this),
-                    pair.black && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                    pair.black && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                       type: "button",
                       className: `line-move ${safePly === pair.black.stepIndex + 1 ? "is-active" : ""}`,
                       onClick: () => setPly(pair.black.stepIndex + 1),
@@ -29820,18 +30180,18 @@ function OpeningsPage({
                   ]
                 }, pair.number, true, undefined, this))
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "move-idea",
                 "aria-live": "polite",
-                children: currentStep && currentIdea ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(jsx_dev_runtime7.Fragment, {
+                children: currentStep && currentIdea ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(jsx_dev_runtime8.Fragment, {
                   children: [
-                    /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                    /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                       className: "eyebrow eyebrow-gold",
                       children: "Idea behind the move"
                     }, undefined, false, undefined, this),
-                    /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+                    /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("strong", {
+                        /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
                           children: stepLabel
                         }, undefined, false, undefined, this),
                         " ",
@@ -29839,20 +30199,20 @@ function OpeningsPage({
                       ]
                     }, undefined, true, undefined, this)
                   ]
-                }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+                }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                   className: "move-idea-empty",
                   children: "Step through the moves to see the idea behind each one."
                 }, undefined, false, undefined, this)
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("aside", {
+          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("aside", {
             className: "opening-notes",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "opening-notes-head",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                     className: "eyebrow eyebrow-ink",
                     children: [
                       opening.side === "w" ? "As White" : "As Black",
@@ -29860,41 +30220,41 @@ function OpeningsPage({
                       opening.difficulty
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("h2", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h2", {
                     children: opening.tagline
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                     children: opening.summary
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              recommended && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              recommended && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "opening-adapt",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                     className: "eyebrow eyebrow-ink",
                     children: "Suggested for you"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                     children: model.recommendedOpening.reason
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "opening-ideas",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                     className: "eyebrow eyebrow-ink",
                     children: "Key ideas"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("ol", {
-                    children: opening.ideas.map((idea, index) => /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("li", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("ol", {
+                    children: opening.ideas.map((idea, index) => /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("li", {
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                           className: "idea-number",
                           children: String(index + 1).padStart(2, "0")
                         }, undefined, false, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                           children: idea
                         }, undefined, false, undefined, this)
                       ]
@@ -29902,28 +30262,28 @@ function OpeningsPage({
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "watch-box",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                     className: "eyebrow eyebrow-ink",
                     children: "Watch for"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                     children: opening.watchFor
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "opening-games",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
                     className: "eyebrow eyebrow-ink",
                     children: "From your games"
                   }, undefined, false, undefined, this),
-                  stat && stat.played > 0 ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(jsx_dev_runtime7.Fragment, {
+                  stat && stat.played > 0 ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(jsx_dev_runtime8.Fragment, {
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                         children: [
                           "You played this opening in ",
                           stat.played,
@@ -29934,27 +30294,27 @@ function OpeningsPage({
                           stat.reviewed > 0 && stat.avgLoss !== null ? `In the first 10 moves of ${stat.reviewed} reviewed game${stat.reviewed === 1 ? "" : "s"}, your moves lost about ${stat.avgLoss.toFixed(1)} pawns per move (${stat.openingErrors} error${stat.openingErrors === 1 ? "" : "s"}).` : "Review one of those games to measure your opening moves."
                         ]
                       }, undefined, true, undefined, this),
-                      stat.lastGameId && /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                      stat.lastGameId && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                         type: "button",
                         className: "text-link ink-link",
                         onClick: () => onOpenArchive(stat.lastGameId),
                         children: "Open the last game"
                       }, undefined, false, undefined, this)
                     ]
-                  }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+                  }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                     children: "You have not played this opening in a saved game yet. Try it to see how your moves hold up."
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
                 className: "opening-actions",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                     type: "button",
                     className: "btn btn-ink btn-primary-ink",
                     onClick: () => onPlayOpening(opening),
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(Play, {
+                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(Play, {
                         size: 15,
                         strokeWidth: 2,
                         fill: "currentColor"
@@ -29962,15 +30322,15 @@ function OpeningsPage({
                       "Practise this opening"
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                     type: "button",
                     className: `btn ${studied ? "btn-studied" : "btn-quiet-ink"}`,
                     onClick: () => onToggleStudied(opening.id),
                     children: [
-                      studied ? /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(Check, {
+                      studied ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(Check, {
                         size: 15,
                         strokeWidth: 2.2
-                      }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(Plus, {
+                      }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(Plus, {
                         size: 15,
                         strokeWidth: 1.8
                       }, undefined, false, undefined, this),
@@ -29979,19 +30339,19 @@ function OpeningsPage({
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("button", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
                 type: "button",
                 className: "text-link ink-link",
                 onClick: () => onOpenHandbook(opening.handbookId),
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime7.jsxDEV(BookOpen, {
+                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(BookOpen, {
                     size: 15,
                     strokeWidth: 1.7
                   }, undefined, false, undefined, this),
                   "Read the opening principles"
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime7.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
                 className: "opening-footnote",
                 children: [
                   "Starts a game as ",
@@ -30011,8 +30371,8 @@ function OpeningsPage({
 }
 
 // src/pages/ArchivePage.tsx
-var import_react10 = __toESM(require_react(), 1);
-var jsx_dev_runtime8 = __toESM(require_jsx_dev_runtime(), 1);
+var import_react11 = __toESM(require_react(), 1);
+var jsx_dev_runtime9 = __toESM(require_jsx_dev_runtime(), 1);
 var VERDICT_ORDER = ["blunder", "mistake", "inaccuracy", "best"];
 function isKeyVerdict(verdict) {
   return verdict === "blunder" || verdict === "mistake" || verdict === "inaccuracy";
@@ -30023,22 +30383,22 @@ function moveNumberLabel(move) {
 }
 function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame, onAskCoach, onGoPlay }) {
   const initialId = archiveRequest && games.some((g) => g.id === archiveRequest.gameId) && archiveRequest.gameId || games[0]?.id || "";
-  const [selectedId, setSelectedId] = import_react10.useState(initialId);
-  const [ply, setPly] = import_react10.useState(0);
-  const [inspectIndex, setInspectIndex] = import_react10.useState(null);
-  const [analyzingId, setAnalyzingId] = import_react10.useState(null);
-  const [progress, setProgress] = import_react10.useState({ done: 0, total: 0 });
-  const [error, setError] = import_react10.useState(null);
-  const autoPendingRef = import_react10.useRef(null);
-  const lastRequestNonce = import_react10.useRef(-1);
+  const [selectedId, setSelectedId] = import_react11.useState(initialId);
+  const [ply, setPly] = import_react11.useState(0);
+  const [inspectIndex, setInspectIndex] = import_react11.useState(null);
+  const [analyzingId, setAnalyzingId] = import_react11.useState(null);
+  const [progress, setProgress] = import_react11.useState({ done: 0, total: 0 });
+  const [error, setError] = import_react11.useState(null);
+  const autoPendingRef = import_react11.useRef(null);
+  const lastRequestNonce = import_react11.useRef(-1);
   const selectedGame = games.find((g) => g.id === selectedId) ?? games[0] ?? null;
-  const positions = import_react10.useMemo(() => selectedGame ? positionsFromMoves(selectedGame.moves) : [START_FEN], [selectedGame]);
+  const positions = import_react11.useMemo(() => selectedGame ? positionsFromMoves(selectedGame.moves) : [START_FEN], [selectedGame]);
   const safePly = Math.max(0, Math.min(positions.length - 1, ply));
   const totalMoves = selectedGame?.moves.length ?? 0;
   const review = selectedGame?.review ?? null;
   const isAnalyzingThis = Boolean(selectedGame && analyzingId === selectedGame.id);
   const inspectedMove = review && inspectIndex !== null ? review.moves.find((m) => m.index === inspectIndex) ?? null : null;
-  import_react10.useEffect(() => {
+  import_react11.useEffect(() => {
     if (!archiveRequest || archiveRequest.nonce === lastRequestNonce.current)
       return;
     lastRequestNonce.current = archiveRequest.nonce;
@@ -30048,7 +30408,7 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
         autoPendingRef.current = archiveRequest.gameId;
     }
   }, [archiveRequest, games]);
-  import_react10.useEffect(() => {
+  import_react11.useEffect(() => {
     if (!selectedGame) {
       setPly(0);
       setInspectIndex(null);
@@ -30058,7 +30418,7 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
     setInspectIndex(null);
     setError(null);
   }, [selectedGame?.id]);
-  import_react10.useEffect(() => {
+  import_react11.useEffect(() => {
     if (!selectedGame)
       return;
     if (autoPendingRef.current !== selectedGame.id)
@@ -30072,7 +30432,7 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
     autoPendingRef.current = null;
     analyzeGame(selectedGame);
   }, [selectedGame?.id, selectedGame?.review, analyzingId]);
-  import_react10.useEffect(() => {
+  import_react11.useEffect(() => {
     if (!selectedGame) {
       registerCoachContext(async () => ({ page: "archive", note: "The archive is empty so far." }));
       return () => registerCoachContext(null);
@@ -30136,46 +30496,46 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
     }
   }
   if (!selectedGame) {
-    return /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+    return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
       className: "page archive-page",
       children: [
-        /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("header", {
+        /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("header", {
           className: "page-heading",
-          children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+          children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
             children: [
-              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                 className: "eyebrow",
                 children: "Archive"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h1", {
+              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h1", {
                 children: "Your games"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                 children: "Finish a game and it is saved here. The engine can then review it and show you what to learn."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this)
         }, undefined, false, undefined, this),
-        /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+        /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
           className: "archive-empty",
           children: [
-            /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("img", {
+            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("img", {
               src: "/pieces/bN.svg",
               alt: "",
               "aria-hidden": "true"
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h2", {
+            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
               children: "No games yet."
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
               children: "Play a game first. When it ends, it will be saved here automatically."
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
               type: "button",
               className: "btn btn-primary",
               onClick: onGoPlay,
               children: [
-                /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(Play, {
+                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(Play, {
                   size: 16,
                   strokeWidth: 2,
                   fill: "currentColor"
@@ -30238,41 +30598,41 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
       blackIndex: i + 1 < selectedGame.moves.length ? i + 1 : null
     });
   }
-  return /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
     className: "page archive-page",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("header", {
+      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("header", {
         className: "page-heading archive-heading",
-        children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+        children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
           children: [
-            /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
               className: "eyebrow",
               children: "Archive"
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h1", {
+            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h1", {
               children: "Your games"
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
               children: "Open a finished game. The engine review shows your accuracy and the moments that changed the game."
             }, undefined, false, undefined, this)
           ]
         }, undefined, true, undefined, this)
       }, undefined, false, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
         className: "archive-layout",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("nav", {
+          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("nav", {
             className: "archive-list",
             "aria-label": "Saved games",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                 className: "archive-list-head",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                     className: "eyebrow",
                     children: "Saved games"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                     children: [
                       games.length,
                       " game",
@@ -30283,25 +30643,25 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
               }, undefined, true, undefined, this),
               games.map((game) => {
                 const active = game.id === selectedGame.id;
-                return /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+                return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
                   type: "button",
                   className: `archive-item ${active ? "is-active" : ""}`,
                   onClick: () => selectGame(game.id),
                   children: [
-                    /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                    /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                       className: `archive-result archive-result-${game.outcome}`,
                       children: resultLabel(game)
                     }, undefined, false, undefined, this),
-                    /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                    /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                       className: "archive-item-copy",
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                        /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                           children: [
                             "vs ",
                             game.opponent.name
                           ]
                         }, undefined, true, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                        /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                           children: [
                             formatShortDate(game.createdAt),
                             " · ",
@@ -30311,10 +30671,10 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                         }, undefined, true, undefined, this)
                       ]
                     }, undefined, true, undefined, this),
-                    game.review ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                    game.review ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                       className: "archive-reviewed",
                       children: "Reviewed"
-                    }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                    }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                       className: "archive-unread",
                       children: "Not reviewed"
                     }, undefined, false, undefined, this)
@@ -30323,15 +30683,15 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
               })
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("section", {
+          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("section", {
             className: "archive-detail",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                 className: "archive-detail-head",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                         className: "eyebrow",
                         children: [
                           formatLongDate(selectedGame.createdAt),
@@ -30340,13 +30700,13 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                           selectedGame.source ? ` · ${selectedGame.source}` : ""
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h2", {
+                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
                         children: [
                           "vs ",
                           selectedGame.opponent.name
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                         children: [
                           selectedGame.opponent.title,
                           " · about ",
@@ -30356,20 +30716,20 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                       }, undefined, true, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                     className: `result-plaque result-plaque-${selectedGame.outcome}`,
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                         className: "result-score",
                         children: resultLabel(selectedGame)
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                         className: "result-copy",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                             children: gameOutcomeLabel(selectedGame)
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                             children: selectedGame.reason
                           }, undefined, false, undefined, this)
                         ]
@@ -30378,13 +30738,13 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                 className: "archive-work",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                     className: "archive-board-col",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChessBoard, {
+                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(ChessBoard, {
                         fen: positions[safePly],
                         orientation: selectedGame.playerColor,
                         interactive: false,
@@ -30392,40 +30752,40 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                         arrows,
                         label: "Game review board"
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                         className: "archive-board-tools",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "opening-nav",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
                                 type: "button",
                                 className: "icon-btn",
                                 onClick: () => goToPly(0),
                                 disabled: safePly === 0,
                                 "aria-label": "First position",
-                                children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChevronsLeft, {
+                                children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(ChevronsLeft, {
                                   size: 17,
                                   strokeWidth: 1.7
                                 }, undefined, false, undefined, this)
                               }, undefined, false, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
                                 type: "button",
                                 className: "icon-btn",
                                 onClick: () => goToPly(safePly - 1),
                                 disabled: safePly === 0,
                                 "aria-label": "Previous move",
-                                children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChevronLeft, {
+                                children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(ChevronLeft, {
                                   size: 18,
                                   strokeWidth: 1.7
                                 }, undefined, false, undefined, this)
                               }, undefined, false, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 className: "ply-counter",
                                 children: [
                                   safePly === 0 ? "Start" : `After move ${Math.ceil(safePly / 2)}`,
                                   " ",
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                                     children: [
                                       "· ",
                                       safePly,
@@ -30435,31 +30795,31 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                                   }, undefined, true, undefined, this)
                                 ]
                               }, undefined, true, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
                                 type: "button",
                                 className: "icon-btn",
                                 onClick: () => goToPly(safePly + 1),
                                 disabled: safePly >= totalMoves,
                                 "aria-label": "Next move",
-                                children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChevronRight, {
+                                children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(ChevronRight, {
                                   size: 18,
                                   strokeWidth: 1.7
                                 }, undefined, false, undefined, this)
                               }, undefined, false, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
                                 type: "button",
                                 className: "icon-btn",
                                 onClick: () => goToPly(totalMoves),
                                 disabled: safePly >= totalMoves,
                                 "aria-label": "Final position",
-                                children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ChevronsRight, {
+                                children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(ChevronsRight, {
                                   size: 17,
                                   strokeWidth: 1.7
                                 }, undefined, false, undefined, this)
                               }, undefined, false, undefined, this)
                             ]
                           }, undefined, true, undefined, this),
-                          inspectedMove ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                          inspectedMove ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                             className: "inspect-flag",
                             children: [
                               "Showing position before ",
@@ -30467,57 +30827,57 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                               " ",
                               inspectedMove.san
                             ]
-                          }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                          }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                             className: "board-caption",
                             children: "Use the arrow keys of the game to step through."
                           }, undefined, false, undefined, this)
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                         className: "move-ledger",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "move-ledger-head",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 className: "eyebrow",
                                 children: "Scoresheet"
                               }, undefined, false, undefined, this),
-                              review && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                              review && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                                 className: "ledger-legend",
                                 "aria-label": "Move symbols",
                                 children: [
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     children: "★ best"
                                   }, undefined, false, undefined, this),
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     children: "?! inaccuracy"
                                   }, undefined, false, undefined, this),
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     children: "? mistake"
                                   }, undefined, false, undefined, this),
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     children: "?? blunder"
                                   }, undefined, false, undefined, this)
                                 ]
                               }, undefined, true, undefined, this)
                             ]
                           }, undefined, true, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "ledger-rows",
-                            children: groupedMoves.map((row) => /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                            children: groupedMoves.map((row) => /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                               className: "ledger-row",
                               children: [
-                                /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                   className: "ledger-number",
                                   children: [
                                     row.number,
                                     "."
                                   ]
                                 }, undefined, true, undefined, this),
-                                [row.whiteIndex, row.blackIndex].map((moveIndex, slot) => moveIndex === null ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                [row.whiteIndex, row.blackIndex].map((moveIndex, slot) => moveIndex === null ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                   className: "ledger-empty"
-                                }, slot, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(LedgerMove, {
+                                }, slot, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(LedgerMove, {
                                   move: selectedGame.moves[moveIndex],
                                   verdict: review?.moves[moveIndex]?.verdict,
                                   active: safePly === moveIndex + 1 && inspectIndex === null,
@@ -30533,54 +30893,54 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                       }, undefined, true, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("aside", {
+                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("aside", {
                     className: "review-sheet",
                     children: [
-                      !review && !isAnalyzingThis && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(jsx_dev_runtime8.Fragment, {
+                      !review && !isAnalyzingThis && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(jsx_dev_runtime9.Fragment, {
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                             className: "eyebrow eyebrow-ink",
                             children: "Engine review"
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h2", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
                             children: "Review this game."
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                             children: "The engine checks every move. You will see your accuracy, your mistakes, and the better moves."
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("ul", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("ul", {
                             className: "review-promise",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("li", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("li", {
                                 children: [
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     className: "ink-gem",
                                     children: "◆"
                                   }, undefined, false, undefined, this),
                                   " Accuracy for both sides"
                                 ]
                               }, undefined, true, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("li", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("li", {
                                 children: [
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     className: "ink-gem",
                                     children: "◆"
                                   }, undefined, false, undefined, this),
                                   " Blunders, mistakes and inaccuracies"
                                 ]
                               }, undefined, true, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("li", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("li", {
                                 children: [
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     className: "ink-gem",
                                     children: "◆"
                                   }, undefined, false, undefined, this),
                                   " The key moments, with the better move"
                                 ]
                               }, undefined, true, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("li", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("li", {
                                 children: [
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     className: "ink-gem",
                                     children: "◆"
                                   }, undefined, false, undefined, this),
@@ -30589,45 +30949,45 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                               }, undefined, true, undefined, this)
                             ]
                           }, undefined, true, undefined, this),
-                          selectedGame.moves.length === 0 ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                          selectedGame.moves.length === 0 ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                             className: "review-error",
                             children: "This game has no moves to review."
-                          }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+                          }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
                             type: "button",
                             className: "btn btn-ink btn-primary-ink",
                             onClick: () => void analyzeGame(selectedGame),
                             disabled: Boolean(analyzingId),
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(ScanSearch, {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(ScanSearch, {
                                 size: 16,
                                 strokeWidth: 1.8
                               }, undefined, false, undefined, this),
                               analyzingId && !isAnalyzingThis ? "Another review is running…" : "Review game"
                             ]
                           }, undefined, true, undefined, this),
-                          error && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                          error && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                             className: "review-error",
                             role: "alert",
                             children: error
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                             className: "review-fineprint",
                             children: "Your progress stays in this browser. Nothing is uploaded."
                           }, undefined, false, undefined, this)
                         ]
                       }, undefined, true, undefined, this),
-                      isAnalyzingThis && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                      isAnalyzingThis && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                         className: "review-progress",
                         "aria-live": "polite",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                             className: "eyebrow eyebrow-ink",
                             children: "Engine review"
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h2", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
                             children: "Reviewing your game…"
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                             children: [
                               "The engine has checked ",
                               progress.done,
@@ -30636,23 +30996,23 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                               " positions. This takes a short moment."
                             ]
                           }, undefined, true, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "review-progress-bar",
                             role: "progressbar",
                             "aria-valuemin": 0,
                             "aria-valuemax": progress.total || totalMoves + 1,
                             "aria-valuenow": progress.done,
-                            children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                            children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                               style: { width: `${progress.total ? progress.done / progress.total * 100 : 0}%` }
                             }, undefined, false, undefined, this)
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "review-progress-meta",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 children: "Engine · depth 10"
                               }, undefined, false, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 children: [
                                   progress.done,
                                   " / ",
@@ -30663,64 +31023,64 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                           }, undefined, true, undefined, this)
                         ]
                       }, undefined, true, undefined, this),
-                      review && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(jsx_dev_runtime8.Fragment, {
+                      review && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(jsx_dev_runtime9.Fragment, {
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "review-head",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 className: "eyebrow eyebrow-ink",
                                 children: "Engine review"
                               }, undefined, false, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("h2", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
                                 children: reviewHeadline
                               }, undefined, false, undefined, this)
                             ]
                           }, undefined, true, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "accuracy-grid",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                                 className: "accuracy-cell",
                                 children: [
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     className: "stat-label",
                                     children: "You"
                                   }, undefined, false, undefined, this),
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                                     children: [
                                       myAccuracy,
-                                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                                         children: "%"
                                       }, undefined, false, undefined, this)
                                     ]
                                   }, undefined, true, undefined, this),
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                                     className: "accuracy-bar",
-                                    children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                    children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                       style: { width: `${myAccuracy}%` }
                                     }, undefined, false, undefined, this)
                                   }, undefined, false, undefined, this)
                                 ]
                               }, undefined, true, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                                 className: "accuracy-cell",
                                 children: [
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                     className: "stat-label",
                                     children: selectedGame.opponent.name
                                   }, undefined, false, undefined, this),
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                                     children: [
                                       theirAccuracy,
-                                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                                         children: "%"
                                       }, undefined, false, undefined, this)
                                     ]
                                   }, undefined, true, undefined, this),
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                                     className: "accuracy-bar",
-                                    children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                    children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                       style: { width: `${theirAccuracy}%` }
                                     }, undefined, false, undefined, this)
                                   }, undefined, false, undefined, this)
@@ -30728,75 +31088,75 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                               }, undefined, true, undefined, this)
                             ]
                           }, undefined, true, undefined, this),
-                          myCounts && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          myCounts && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "verdict-tally",
-                            children: VERDICT_ORDER.map((verdict) => /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                            children: VERDICT_ORDER.map((verdict) => /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                               className: `tally-row tally-${verdict}`,
                               children: [
-                                /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                   className: "tally-mark",
                                   children: verdict === "best" ? "★" : VERDICT_MARK[verdict]
                                 }, undefined, false, undefined, this),
-                                /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                   className: "tally-label",
                                   children: VERDICT_PLURAL[verdict]
                                 }, undefined, false, undefined, this),
-                                /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                                   children: myCounts[verdict]
                                 }, undefined, false, undefined, this)
                               ]
                             }, verdict, true, undefined, this))
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "turning-points",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 className: "eyebrow eyebrow-ink",
                                 children: "Turning points"
                               }, undefined, false, undefined, this),
-                              review.keyMoments.length === 0 ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                              review.keyMoments.length === 0 ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                                 className: "turning-clean",
                                 children: [
                                   "No clear turning points. ",
                                   myAccuracy >= 85 ? "A careful game." : "Nothing big went wrong."
                                 ]
-                              }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                              }, undefined, true, undefined, this) : /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                                 className: "turning-list",
                                 children: review.keyMoments.map((index) => {
                                   const move = review.moves[index];
                                   const active = inspectIndex === index;
                                   const insight = move.insight !== undefined ? move.insight : reviewInsight(selectedGame, index);
                                   const reason = insight?.causes.length ? CAUSE_LABELS[insight.causes[0]] : null;
-                                  return /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+                                  return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
                                     type: "button",
                                     className: `turning-item ${active ? "is-active" : ""} turning-${move.verdict}`,
                                     onClick: () => jumpToMoment(index),
                                     children: [
-                                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                         className: "turning-mark",
                                         children: VERDICT_MARK[move.verdict] || "!"
                                       }, undefined, false, undefined, this),
-                                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                         className: "turning-copy",
                                         children: [
-                                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                                             children: [
                                               moveNumberLabel(move),
                                               " ",
                                               move.san,
                                               " ",
-                                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("em", {
+                                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("em", {
                                                 children: VERDICT_LABEL[move.verdict]
                                               }, undefined, false, undefined, this)
                                             ]
                                           }, undefined, true, undefined, this),
-                                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                                             children: [
                                               move.bestMoveSan ? `Engine preferred ${move.bestMoveSan}` : "No clear best move",
                                               move.loss >= 0.1 ? ` · −${move.loss.toFixed(1)} pawns` : ""
                                             ]
                                           }, undefined, true, undefined, this),
-                                          reason && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                                          reason && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                                             className: "turning-cause-tag",
                                             children: reason
                                           }, undefined, false, undefined, this)
@@ -30808,28 +31168,28 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                               }, undefined, false, undefined, this)
                             ]
                           }, undefined, true, undefined, this),
-                          inspectedMove && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          inspectedMove && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "turning-note",
                             id: "turning-note",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 className: "eyebrow eyebrow-ink",
                                 children: "Better move"
                               }, undefined, false, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                                 children: [
                                   "Before ",
                                   moveNumberLabel(inspectedMove),
                                   " ",
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                                     children: inspectedMove.san
                                   }, undefined, false, undefined, this),
                                   ", the engine preferred",
                                   " ",
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                                     children: inspectedMove.bestMoveSan ?? "a different path"
                                   }, undefined, false, undefined, this),
-                                  inspectedMove.bestLineSan.length > 0 ? /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(jsx_dev_runtime8.Fragment, {
+                                  inspectedMove.bestLineSan.length > 0 ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(jsx_dev_runtime9.Fragment, {
                                     children: [
                                       " — beginning ",
                                       inspectedMove.bestLineSan.slice(0, 4).join(" "),
@@ -30838,19 +31198,19 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                                   }, undefined, true, undefined, this) : "."
                                 ]
                               }, undefined, true, undefined, this),
-                              inspectedDescription && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                              inspectedDescription && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                                 className: "turning-cause",
                                 children: [
-                                  inspectedDescription.whatHappened && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                                  inspectedDescription.whatHappened && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                                     children: inspectedDescription.whatHappened
                                   }, undefined, false, undefined, this),
-                                  inspectedDescription.missed && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                                  inspectedDescription.missed && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                                     children: inspectedDescription.missed
                                   }, undefined, false, undefined, this),
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                                     className: "turning-lookfor",
                                     children: [
-                                      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("strong", {
+                                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
                                         children: "Look for next time:"
                                       }, undefined, false, undefined, this),
                                       " ",
@@ -30859,7 +31219,7 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                                   }, undefined, true, undefined, this)
                                 ]
                               }, undefined, true, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("small", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
                                 children: [
                                   "Evaluation went from ",
                                   inspectedMove.evalBeforeText,
@@ -30870,14 +31230,14 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                               }, undefined, true, undefined, this)
                             ]
                           }, undefined, true, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "review-actions",
-                            children: /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+                            children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
                               type: "button",
                               className: "btn btn-ink btn-primary-ink",
                               onClick: () => onAskCoach("Give me one clear lesson from this game."),
                               children: [
-                                /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(MessageCircle, {
+                                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(MessageCircle, {
                                   size: 15,
                                   strokeWidth: 1.8
                                 }, undefined, false, undefined, this),
@@ -30885,12 +31245,12 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                               ]
                             }, undefined, true, undefined, this)
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                             className: "review-footer",
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 children: [
-                                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(BookOpen, {
+                                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(BookOpen, {
                                     size: 13,
                                     strokeWidth: 1.7
                                   }, undefined, false, undefined, this),
@@ -30898,7 +31258,7 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                                   review.depth
                                 ]
                               }, undefined, true, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
                                 children: [
                                   "Reviewed ",
                                   formatLongDate(review.reviewedAt)
@@ -30912,14 +31272,14 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
                 className: "archive-next",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV(Crest, {
+                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(Crest, {
                     size: 28,
                     piece: "bN"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("p", {
+                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
                     children: "After every game, find one move you would play differently. Say the reason in one short sentence."
                   }, undefined, false, undefined, this)
                 ]
@@ -30938,16 +31298,16 @@ function LedgerMove({
   onClick
 }) {
   const mark = verdict ? VERDICT_MARK[verdict] : "";
-  return /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("button", {
+  return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
     type: "button",
     className: `ledger-move ${active ? "is-active" : ""} ${verdict && isKeyVerdict(verdict) ? `is-${verdict}` : ""}`,
     onClick,
     title: verdict ? `${VERDICT_LABEL[verdict]}${mark ? ` (${mark})` : ""}` : "Go to this position",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("span", {
+      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
         children: move.san
       }, undefined, false, undefined, this),
-      mark && /* @__PURE__ */ jsx_dev_runtime8.jsxDEV("sup", {
+      mark && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("sup", {
         children: mark
       }, undefined, false, undefined, this)
     ]
@@ -30955,7 +31315,7 @@ function LedgerMove({
 }
 
 // src/pages/ProgressPage.tsx
-var jsx_dev_runtime9 = __toESM(require_jsx_dev_runtime(), 1);
+var jsx_dev_runtime10 = __toESM(require_jsx_dev_runtime(), 1);
 var WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 function bandSlug(band) {
   if (band === "Needs work")
@@ -31015,56 +31375,56 @@ function ProgressPage({
     archive: "Game review",
     play: "Adaptive game"
   };
-  return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
     className: "page progress-page",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("header", {
+      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("header", {
         className: "page-heading progress-heading",
-        children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+        children: /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
           children: [
-            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+            /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
               className: "eyebrow",
               children: "Progress"
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h1", {
+            /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("h1", {
               children: "Your chess profile"
             }, undefined, false, undefined, this),
-            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+            /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
               children: "This comes from your real puzzles and games. Each part changes as you play, and it says when there is not enough evidence yet."
             }, undefined, false, undefined, this)
           ]
         }, undefined, true, undefined, this)
       }, undefined, false, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("section", {
+      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("section", {
         className: "ascents-stats",
         "aria-label": "Your numbers so far",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "ascent-stat",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                 className: "stat-label",
                 children: "Estimated level"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                 children: model.estimatedStrength
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("small", {
                 children: model.gameRating === null ? "Starting point from your puzzle rating" : `About this level · from ${model.ratedGames} finished game${model.ratedGames === 1 ? "" : "s"}`
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "ascent-stat",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                 className: "stat-label",
                 children: "Puzzles solved"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                 children: [
                   solvedPuzzles,
-                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                     className: "stat-of",
                     children: [
                       "/",
@@ -31073,45 +31433,45 @@ function ProgressPage({
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("small", {
                 children: "across nine patterns"
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "ascent-stat",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                 className: "stat-label",
                 children: "Average accuracy"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
-                children: model.averageAccuracy !== null ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(jsx_dev_runtime9.Fragment, {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
+                children: model.averageAccuracy !== null ? /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(jsx_dev_runtime10.Fragment, {
                   children: [
                     model.averageAccuracy,
-                    /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                    /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                       className: "stat-of",
                       children: "%"
                     }, undefined, false, undefined, this)
                   ]
                 }, undefined, true, undefined, this) : "—"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("small", {
                 children: model.reviewedGames ? `${model.reviewedGames} game${model.reviewedGames === 1 ? "" : "s"} reviewed` : "review a game to see this"
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "ascent-stat",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                 className: "stat-label",
                 children: "Games reviewed"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                 children: model.reviewedGames
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("small", {
                 children: [
                   model.finishedGames,
                   " finished in the Archive"
@@ -31119,55 +31479,55 @@ function ProgressPage({
               }, undefined, true, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "ascent-stat",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                 className: "stat-label",
                 children: "Days in a row"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                 children: streak
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("small", {
                 children: streak > 0 ? "keep it small and steady" : "practise today to start"
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("section", {
+      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("section", {
         className: "profile-section",
         "aria-label": "Chess profile",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "section-heading compact",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                 className: "eyebrow",
                 children: "Chess profile"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("h2", {
                 children: "Your chess skills"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                 children: "Each part is measured from your own moves. More puzzles and reviewed games make it more accurate."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "profile-grid",
-            children: model.attributes.map((attr) => /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("article", {
+            children: model.attributes.map((attr) => /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("article", {
               className: `profile-card band-${bandSlug(attr.band)}`,
               children: [
-                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                   className: "profile-label",
                   children: attr.label
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                   children: attr.band
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                   children: attr.evidence
                 }, undefined, false, undefined, this)
               ]
@@ -31175,57 +31535,57 @@ function ProgressPage({
           }, undefined, false, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("section", {
+      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("section", {
         className: "pattern-section",
         "aria-label": "Patterns in your mistakes",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "section-heading compact",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                 className: "eyebrow",
                 children: "Mistake patterns"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("h2", {
                 children: "What your mistakes have in common"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                 children: "Every reviewed mistake is sorted into a group from the position itself. These groups tell you what to practise."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "pattern-columns",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
-                children: model.patterns.length === 0 ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+                children: model.patterns.length === 0 ? /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                   className: "pattern-empty",
                   children: model.reviewedGames === 0 ? "Review a finished game with the engine. Your mistake patterns will show here." : "No clear mistake patterns yet. Play and review another game when you can."
-                }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+                }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                   className: "pattern-list",
                   children: model.patterns.map((pattern) => {
                     const actionable = Boolean(pattern.motif || pattern.lessonId);
-                    return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+                    return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                       className: "pattern-row",
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                           className: "pattern-count",
                           children: [
                             pattern.count,
                             "×"
                           ]
                         }, undefined, true, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+                        /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                           children: pattern.label
                         }, undefined, false, undefined, this),
-                        actionable && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
+                        actionable && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
                           type: "button",
                           className: "text-link pattern-action",
                           onClick: () => pattern.motif ? onOpenTactics(pattern.motif) : onOpenLesson(pattern.lessonId),
                           children: [
                             pattern.motif ? "Practise puzzles" : "Read lesson",
                             " ",
-                            /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(ArrowRight, {
+                            /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(ArrowRight, {
                               size: 13,
                               strokeWidth: 1.8
                             }, undefined, false, undefined, this)
@@ -31236,26 +31596,26 @@ function ProgressPage({
                   })
                 }, undefined, false, undefined, this)
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("aside", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("aside", {
                 className: "strengths-box",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                     className: "eyebrow",
                     children: "Strong points"
                   }, undefined, false, undefined, this),
-                  model.strengths.length > 0 ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("ul", {
-                    children: model.strengths.map((item) => /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("li", {
+                  model.strengths.length > 0 ? /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("ul", {
+                    children: model.strengths.map((item) => /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("li", {
                       children: [
-                        /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(Check, {
+                        /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(Check, {
                           size: 13,
                           strokeWidth: 2.2
                         }, undefined, false, undefined, this),
-                        /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                        /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                           children: item
                         }, undefined, false, undefined, this)
                       ]
                     }, item, true, undefined, this))
-                  }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+                  }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                     children: "Strong points appear here when your results show them clearly."
                   }, undefined, false, undefined, this)
                 ]
@@ -31264,66 +31624,66 @@ function ProgressPage({
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
         className: "progress-columns",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("section", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("section", {
             className: "mastery-section",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                 className: "section-heading compact",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                     className: "eyebrow",
                     children: "Puzzle patterns"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
+                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("h2", {
                     children: "What you have practised"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                     children: "Each pattern has three puzzles. Solve all three and it is done. The marked one is your current target."
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                 className: "mastery-list",
                 children: motifStats.map((stat) => {
                   const info = MOTIFS[stat.motif];
                   const allDone = stat.solved === stat.total;
                   const isFocus = model.focus.motif === stat.motif;
-                  return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+                  return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                     className: `mastery-row ${allDone ? "is-mastered" : ""} ${isFocus ? "needs-work" : ""}`,
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                         className: "mastery-copy",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                             className: "mastery-family",
                             children: info.family
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+                          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                             children: info.label
                           }, undefined, false, undefined, this)
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                         className: "mastery-pips",
                         "aria-label": `${stat.solved} of ${stat.total} solved`,
-                        children: Array.from({ length: stat.total }, (_, i) => /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                        children: Array.from({ length: stat.total }, (_, i) => /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                           className: `mastery-pip ${i < stat.solved ? "is-filled" : ""}`,
-                          children: i < stat.solved && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(Check, {
+                          children: i < stat.solved && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(Check, {
                             size: 11,
                             strokeWidth: 2.6
                           }, undefined, false, undefined, this)
                         }, i, false, undefined, this))
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                         className: "mastery-count",
                         children: [
                           stat.solved,
                           "/",
                           stat.total,
-                          isFocus && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("em", {
+                          isFocus && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("em", {
                             children: "for you"
                           }, undefined, false, undefined, this)
                         ]
@@ -31332,7 +31692,7 @@ function ProgressPage({
                   }, stat.motif, true, undefined, this);
                 })
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
                 type: "button",
                 className: "text-link",
                 onClick: () => onOpenTactics(model.focus.motif),
@@ -31344,61 +31704,61 @@ function ProgressPage({
               }, undefined, true, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("section", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("section", {
             className: "road-section",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                 className: "section-heading compact",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                     className: "eyebrow",
                     children: "Next steps"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
+                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("h2", {
                     children: "What to do next"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                     children: "Picked from your weakest patterns and your latest results."
                   }, undefined, false, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("ol", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("ol", {
                 className: "road-list",
                 children: model.nextActions.map((action, index) => {
                   const isNext = index === 0;
-                  return /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("li", {
+                  return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("li", {
                     className: `road-stage ${isNext ? "is-next" : ""}`,
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                         className: "road-stage-head",
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                             className: "road-number",
                             children: String(index + 1).padStart(2, "0")
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+                          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
                             children: [
-                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+                              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                                 children: action.title
                               }, undefined, false, undefined, this),
-                              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                                 children: actionKindLabel[action.kind]
                               }, undefined, false, undefined, this)
                             ]
                           }, undefined, true, undefined, this)
                         ]
                       }, undefined, true, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                         children: action.detail
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
                         type: "button",
                         className: `btn btn-small ${isNext ? "btn-primary" : "btn-quiet-ink road-action"}`,
                         onClick: () => runAction(action),
                         children: [
                           action.cta,
                           " ",
-                          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV(ArrowRight, {
+                          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(ArrowRight, {
                             size: 15,
                             strokeWidth: 1.8
                           }, undefined, false, undefined, this)
@@ -31408,7 +31768,7 @@ function ProgressPage({
                   }, action.id, true, undefined, this);
                 })
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                 className: "profile-note",
                 children: [
                   studiedCount,
@@ -31421,50 +31781,50 @@ function ProgressPage({
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("section", {
+      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("section", {
         className: "week-section",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "week-copy",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                 className: "eyebrow",
                 children: "Last seven days"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("h2", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("h2", {
                 children: "Days you practised"
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
                 children: "A day counts when you solve a puzzle, study an opening, play a game, or review one. Miss a day and nothing is lost."
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
             className: "week-strip",
             "aria-label": "Activity over the last seven days",
-            children: days.map((day) => /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("div", {
+            children: days.map((day) => /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
               className: `week-day ${day.active ? "is-active" : ""} ${day.isToday ? "is-today" : ""}`,
               children: [
-                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                   className: "week-label",
                   children: day.label
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                   className: "week-disc",
-                  children: day.active ? /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                  children: day.active ? /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                     className: "week-disc-inner",
-                    children: /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("strong", {
+                    children: /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
                       children: day.total
                     }, undefined, false, undefined, this)
-                  }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                  }, undefined, false, undefined, this) : /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                     className: "week-disc-empty"
                   }, undefined, false, undefined, this)
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
                   className: "week-date",
                   children: day.dateNum
                 }, undefined, false, undefined, this),
-                day.isToday && /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("small", {
+                day.isToday && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("small", {
                   children: "today"
                 }, undefined, false, undefined, this)
               ]
@@ -31472,13 +31832,13 @@ function ProgressPage({
           }, undefined, false, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("footer", {
+      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("footer", {
         className: "page-footer",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
             children: "Caïssa · Local chess practice"
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime9.jsxDEV("span", {
+          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
             children: "Your progress stays in this browser. Nothing is uploaded."
           }, undefined, false, undefined, this)
         ]
@@ -31488,7 +31848,7 @@ function ProgressPage({
 }
 
 // src/App.tsx
-var jsx_dev_runtime10 = __toESM(require_jsx_dev_runtime(), 1);
+var jsx_dev_runtime11 = __toESM(require_jsx_dev_runtime(), 1);
 var PROFILE = { name: "Player" };
 var NAV = [
   { view: "study", label: "Practice" },
@@ -31507,23 +31867,23 @@ function NavIcon({ view, size = 18 }) {
   const props = { size, strokeWidth: 1.8 };
   switch (view) {
     case "study":
-      return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(GraduationCap, {
+      return /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(GraduationCap, {
         ...props
       }, undefined, false, undefined, this);
     case "play":
-      return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(Swords, {
+      return /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(Swords, {
         ...props
       }, undefined, false, undefined, this);
     case "openings":
-      return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(BookOpen, {
+      return /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(BookOpen, {
         ...props
       }, undefined, false, undefined, this);
     case "archive":
-      return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(Archive, {
+      return /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(Archive, {
         ...props
       }, undefined, false, undefined, this);
     case "progress":
-      return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(TrendingUp, {
+      return /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(TrendingUp, {
         ...props
       }, undefined, false, undefined, this);
     default:
@@ -31545,64 +31905,65 @@ var DRAWER_PLACEHOLDERS = {
   progress: "Ask a question…"
 };
 function App() {
-  const [progress, setProgress] = import_react11.useState(() => seedGameRating(loadProgress(), loadGames()));
-  const [games, setGames] = import_react11.useState(() => loadGames());
-  const [view, setView] = import_react11.useState(() => viewFromHash());
-  const [coachOpen, setCoachOpen] = import_react11.useState(false);
-  const [chat, setChat] = import_react11.useState([]);
-  const [chatLoading, setChatLoading] = import_react11.useState(false);
-  const [coachStatus, setCoachStatus] = import_react11.useState(null);
-  const [studyIntent, setStudyIntent] = import_react11.useState(null);
-  const [playRequest, setPlayRequest] = import_react11.useState(null);
-  const [archiveRequest, setArchiveRequest] = import_react11.useState(null);
-  const [openingIntent, setOpeningIntent] = import_react11.useState(null);
-  const [toast, setToast] = import_react11.useState(null);
-  const model = import_react11.useMemo(() => buildPlayerModel(progress, games), [progress, games]);
-  const suggestedPersona = import_react11.useMemo(() => adaptivePersona(model.estimatedStrength), [model.estimatedStrength]);
-  const coachContextRef = import_react11.useRef(null);
-  const chatRef = import_react11.useRef([]);
-  const chatBusyRef = import_react11.useRef(false);
-  const viewRef = import_react11.useRef(view);
-  const modelRef = import_react11.useRef(model);
-  const toastTimer = import_react11.useRef(null);
-  const nonceRef = import_react11.useRef(0);
+  const [progress, setProgress] = import_react12.useState(() => seedGameRating(loadProgress(), loadGames()));
+  const [games, setGames] = import_react12.useState(() => loadGames());
+  const [view, setView] = import_react12.useState(() => viewFromHash());
+  const [coachOpen, setCoachOpen] = import_react12.useState(false);
+  const [chat, setChat] = import_react12.useState([]);
+  const [chatLoading, setChatLoading] = import_react12.useState(false);
+  const [coachStatus, setCoachStatus] = import_react12.useState(null);
+  const [studyIntent, setStudyIntent] = import_react12.useState(null);
+  const [playRequest, setPlayRequest] = import_react12.useState(null);
+  const [archiveRequest, setArchiveRequest] = import_react12.useState(null);
+  const [openingIntent, setOpeningIntent] = import_react12.useState(null);
+  const [toast, setToast] = import_react12.useState(null);
+  const lockApp = useLockApp();
+  const model = import_react12.useMemo(() => buildPlayerModel(progress, games), [progress, games]);
+  const suggestedPersona = import_react12.useMemo(() => adaptivePersona(model.estimatedStrength), [model.estimatedStrength]);
+  const coachContextRef = import_react12.useRef(null);
+  const chatRef = import_react12.useRef([]);
+  const chatBusyRef = import_react12.useRef(false);
+  const viewRef = import_react12.useRef(view);
+  const modelRef = import_react12.useRef(model);
+  const toastTimer = import_react12.useRef(null);
+  const nonceRef = import_react12.useRef(0);
   chatRef.current = chat;
   viewRef.current = view;
   modelRef.current = model;
-  const registerCoachContext = import_react11.useCallback((getter) => {
+  const registerCoachContext = import_react12.useCallback((getter) => {
     coachContextRef.current = getter;
   }, []);
-  const showToast = import_react11.useCallback((message) => {
+  const showToast = import_react12.useCallback((message) => {
     setToast(message);
     if (toastTimer.current)
       window.clearTimeout(toastTimer.current);
     toastTimer.current = window.setTimeout(() => setToast(null), 4000);
   }, []);
-  import_react11.useEffect(() => {
+  import_react12.useEffect(() => {
     const onHash = () => setView(viewFromHash());
     window.addEventListener("hashchange", onHash);
     return () => window.removeEventListener("hashchange", onHash);
   }, []);
-  const navigate = import_react11.useCallback((next) => {
+  const navigate = import_react12.useCallback((next) => {
     setView(next);
     const target = `#/${next}`;
     if (window.location.hash !== target)
       window.location.hash = target;
     window.scrollTo({ top: 0, behavior: "auto" });
   }, []);
-  import_react11.useEffect(() => {
+  import_react12.useEffect(() => {
     saveProgress(progress);
   }, [progress]);
-  import_react11.useEffect(() => {
+  import_react12.useEffect(() => {
     saveGames(games);
   }, [games]);
-  import_react11.useEffect(() => {
+  import_react12.useEffect(() => {
     return () => {
       if (toastTimer.current)
         window.clearTimeout(toastTimer.current);
     };
   }, []);
-  import_react11.useEffect(() => {
+  import_react12.useEffect(() => {
     let alive = true;
     const check = async () => {
       const status = await fetchCoachStatus();
@@ -31616,7 +31977,7 @@ function App() {
       window.clearInterval(timer);
     };
   }, []);
-  const sendChat = import_react11.useCallback(async (text) => {
+  const sendChat = import_react12.useCallback(async (text) => {
     const content = text.trim().slice(0, 600);
     if (!content || chatBusyRef.current)
       return;
@@ -31682,11 +32043,11 @@ function App() {
       setChatLoading(false);
     }
   }, [showToast]);
-  const askCoachFromPage = import_react11.useCallback((prompt) => {
+  const askCoachFromPage = import_react12.useCallback((prompt) => {
     setCoachOpen(true);
     sendChat(prompt);
   }, [sendChat]);
-  const handleSaveGame = import_react11.useCallback((game, opts) => {
+  const handleSaveGame = import_react12.useCallback((game, opts) => {
     setGames((prev) => {
       const exists = prev.some((g) => g.id === game.id);
       const next = exists ? prev.map((g) => g.id === game.id ? game : g) : [game, ...prev];
@@ -31699,25 +32060,25 @@ function App() {
       setProgress((prev) => applyReviewQuality(bumpActivity(prev, "reviews", 1), game));
     }
   }, []);
-  const handleUpdateGame = import_react11.useCallback((game, opts) => {
+  const handleUpdateGame = import_react12.useCallback((game, opts) => {
     setGames((prev) => prev.map((g) => g.id === game.id ? game : g));
     if (opts?.reviewed) {
       setProgress((prev) => applyReviewQuality(bumpActivity(prev, "reviews", 1), game));
     }
   }, []);
-  const handlePuzzleSolved = import_react11.useCallback((puzzle) => {
+  const handlePuzzleSolved = import_react12.useCallback((puzzle) => {
     setProgress((prev) => recordPuzzleSolved(prev, puzzle));
   }, []);
-  const handlePuzzleMiss = import_react11.useCallback((puzzle, penalize) => {
+  const handlePuzzleMiss = import_react12.useCallback((puzzle, penalize) => {
     setProgress((prev) => recordPuzzleMiss(prev, puzzle, penalize));
   }, []);
-  const handlePuzzleHint = import_react11.useCallback((puzzle) => {
+  const handlePuzzleHint = import_react12.useCallback((puzzle) => {
     setProgress((prev) => recordPuzzleHint(prev, puzzle.id));
   }, []);
-  const handleLessonRead = import_react11.useCallback((lessonId) => {
+  const handleLessonRead = import_react12.useCallback((lessonId) => {
     setProgress((prev) => recordLessonRead(prev, lessonId));
   }, []);
-  const toggleOpeningStudied = import_react11.useCallback((openingId) => {
+  const toggleOpeningStudied = import_react12.useCallback((openingId) => {
     setProgress((prev) => {
       if (prev.openingsStudied.includes(openingId)) {
         return { ...prev, openingsStudied: prev.openingsStudied.filter((id) => id !== openingId) };
@@ -31725,17 +32086,17 @@ function App() {
       return recordOpeningActivity(prev, openingId, true);
     });
   }, []);
-  const goTactics = import_react11.useCallback((motif) => {
+  const goTactics = import_react12.useCallback((motif) => {
     nonceRef.current += 1;
     setStudyIntent({ nonce: nonceRef.current, tab: "tactics", motif });
     navigate("study");
   }, [navigate]);
-  const goHandbook = import_react11.useCallback((lessonId) => {
+  const goHandbook = import_react12.useCallback((lessonId) => {
     nonceRef.current += 1;
     setStudyIntent({ nonce: nonceRef.current, tab: "handbook", lessonId });
     navigate("study");
   }, [navigate]);
-  const goPlayOpening = import_react11.useCallback((opening) => {
+  const goPlayOpening = import_react12.useCallback((opening) => {
     nonceRef.current += 1;
     setPlayRequest({
       nonce: nonceRef.current,
@@ -31745,14 +32106,14 @@ function App() {
     });
     navigate("play");
   }, [navigate]);
-  const goOpenings = import_react11.useCallback((openingId) => {
+  const goOpenings = import_react12.useCallback((openingId) => {
     if (openingId) {
       nonceRef.current += 1;
       setOpeningIntent({ nonce: nonceRef.current, openingId });
     }
     navigate("openings");
   }, [navigate]);
-  const openArchive = import_react11.useCallback((gameId, autoAnalyze = false) => {
+  const openArchive = import_react12.useCallback((gameId, autoAnalyze = false) => {
     if (gameId) {
       nonceRef.current += 1;
       setArchiveRequest({ nonce: nonceRef.current, gameId, autoAnalyze });
@@ -31761,30 +32122,30 @@ function App() {
   }, [navigate]);
   const streak = computeStreak(progress);
   const activeNav = NAV.find((item) => item.view === view) ?? NAV[0];
-  return /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+  return /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
     className: "app-shell",
     children: [
-      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("aside", {
+      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("aside", {
         className: "sidebar",
         "aria-label": "Main navigation",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
+          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("button", {
             type: "button",
             className: "brand",
             onClick: () => navigate("study"),
             "aria-label": "Caïssa — go to Practice",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(Crest, {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(Crest, {
                 size: 40
               }, undefined, false, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                 className: "brand-copy",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                     className: "brand-name",
                     children: "Caïssa"
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                     className: "brand-sub",
                     children: "Chess practice"
                   }, undefined, false, undefined, this)
@@ -31792,54 +32153,54 @@ function App() {
               }, undefined, true, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("nav", {
+          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("nav", {
             className: "side-nav",
-            children: NAV.map((item) => /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
+            children: NAV.map((item) => /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("button", {
               type: "button",
               className: `side-nav-item ${view === item.view ? "is-active" : ""}`,
               onClick: () => navigate(item.view),
               "aria-current": view === item.view ? "page" : undefined,
               children: [
-                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(NavIcon, {
+                /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(NavIcon, {
                   view: item.view
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                   className: "side-nav-label",
                   children: item.label
                 }, undefined, false, undefined, this)
               ]
             }, item.view, true, undefined, this))
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
             className: "sidebar-bottom",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("button", {
                 type: "button",
                 className: "sidebar-coach-btn",
                 onClick: () => setCoachOpen(true),
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(MessageCircle, {
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(MessageCircle, {
                     size: 17,
                     strokeWidth: 1.8
                   }, undefined, false, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                     className: "sidebar-coach-copy",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("strong", {
                         children: "Coach"
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(ModelBadge, {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(ModelBadge, {
                         status: coachStatus
                       }, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("p", {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("p", {
                 className: "sidebar-credit",
                 children: [
                   "Your progress stays in this browser.",
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("br", {}, undefined, false, undefined, this),
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("br", {}, undefined, false, undefined, this),
                   "Nothing is uploaded."
                 ]
               }, undefined, true, undefined, this)
@@ -31847,47 +32208,47 @@ function App() {
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
         className: "main-column",
         children: [
-          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("header", {
+          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("header", {
             className: "topbar",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                 className: "topbar-left",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                     className: "topbar-mobile-brand",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(Crest, {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(Crest, {
                         size: 28
                       }, undefined, false, undefined, this),
                       "Caïssa"
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                     className: "topbar-crumb",
                     children: [
                       "Caïssa ",
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("i", {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("i", {
                         children: "/"
                       }, undefined, false, undefined, this),
                       " ",
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("strong", {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("strong", {
                         children: activeNav.label
                       }, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                 className: "topbar-right",
                 children: [
-                  streak > 0 && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                  streak > 0 && /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                     className: "streak-chip",
                     title: "Days in a row with practice",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(Flame, {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(Flame, {
                         size: 13,
                         strokeWidth: 1.8
                       }, undefined, false, undefined, this),
@@ -31897,16 +32258,27 @@ function App() {
                       " in a row"
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
+                  lockApp && /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("button", {
+                    type: "button",
+                    className: "icon-btn",
+                    onClick: lockApp,
+                    "aria-label": "Lock the app",
+                    title: "Lock the app",
+                    children: /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(Lock, {
+                      size: 14,
+                      strokeWidth: 1.8
+                    }, undefined, false, undefined, this)
+                  }, undefined, false, undefined, this),
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("button", {
                     type: "button",
                     className: "topbar-coach",
                     onClick: () => setCoachOpen(true),
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(MessageCircle, {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(MessageCircle, {
                         size: 14,
                         strokeWidth: 1.8
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                         className: "topbar-coach-label",
                         children: "Ask coach"
                       }, undefined, false, undefined, this)
@@ -31916,12 +32288,12 @@ function App() {
               }, undefined, true, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("main", {
+          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("main", {
             className: "main-content",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                 style: { display: view === "play" ? undefined : "none" },
-                children: /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(PlayPage, {
+                children: /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(PlayPage, {
                   profile: PROFILE,
                   active: view === "play",
                   model,
@@ -31936,7 +32308,7 @@ function App() {
                   onOpenArchive: (gameId, autoAnalyze) => openArchive(gameId, autoAnalyze)
                 }, undefined, false, undefined, this)
               }, undefined, false, undefined, this),
-              view === "study" && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(StudyPage, {
+              view === "study" && /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(StudyPage, {
                 progress,
                 model,
                 intent: studyIntent,
@@ -31946,7 +32318,7 @@ function App() {
                 onLessonRead: handleLessonRead,
                 registerCoachContext
               }, undefined, false, undefined, this),
-              view === "openings" && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(OpeningsPage, {
+              view === "openings" && /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(OpeningsPage, {
                 progress,
                 model,
                 intent: openingIntent,
@@ -31956,7 +32328,7 @@ function App() {
                 onOpenHandbook: goHandbook,
                 onOpenArchive: (gameId) => openArchive(gameId, false)
               }, undefined, false, undefined, this),
-              view === "archive" && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(ArchivePage, {
+              view === "archive" && /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(ArchivePage, {
                 games,
                 archiveRequest,
                 registerCoachContext,
@@ -31964,7 +32336,7 @@ function App() {
                 onAskCoach: askCoachFromPage,
                 onGoPlay: () => navigate("play")
               }, undefined, false, undefined, this),
-              view === "progress" && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(ProgressPage, {
+              view === "progress" && /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(ProgressPage, {
                 progress,
                 model,
                 onOpenTactics: (motif) => goTactics(motif),
@@ -31975,19 +32347,19 @@ function App() {
               }, undefined, false, undefined, this)
             ]
           }, undefined, true, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("nav", {
+          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("nav", {
             className: "mobile-nav",
             "aria-label": "Navigation",
-            children: NAV.map((item) => /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
+            children: NAV.map((item) => /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("button", {
               type: "button",
               className: `mobile-nav-item ${view === item.view ? "is-active" : ""}`,
               onClick: () => navigate(item.view),
               "aria-current": view === item.view ? "page" : undefined,
               children: [
-                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(NavIcon, {
+                /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(NavIcon, {
                   view: item.view
                 }, undefined, false, undefined, this),
-                /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                   children: item.label
                 }, undefined, false, undefined, this)
               ]
@@ -31995,51 +32367,51 @@ function App() {
           }, undefined, false, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      coachOpen && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(jsx_dev_runtime10.Fragment, {
+      coachOpen && /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(jsx_dev_runtime11.Fragment, {
         children: [
-          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
             className: "drawer-backdrop",
             onClick: () => setCoachOpen(false)
           }, undefined, false, undefined, this),
-          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("aside", {
+          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("aside", {
             className: "coach-drawer",
             "aria-label": "Coach",
             children: [
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                 className: "drawer-head",
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                     className: "drawer-identity",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(Crest, {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(Crest, {
                         size: 36,
                         piece: "wN"
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                         children: [
-                          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("span", {
+                          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                             className: "eyebrow eyebrow-gold",
                             children: coachStatus?.mode === "builtin" ? "Built-in chess coach" : "Local chess coach"
                           }, undefined, false, undefined, this),
-                          /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("h2", {
+                          /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("h2", {
                             children: "Coach"
                           }, undefined, false, undefined, this)
                         ]
                       }, undefined, true, undefined, this)
                     ]
                   }, undefined, true, undefined, this),
-                  /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                     className: "drawer-head-right",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(ModelBadge, {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(ModelBadge, {
                         status: coachStatus
                       }, undefined, false, undefined, this),
-                      /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("button", {
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("button", {
                         type: "button",
                         className: "icon-btn",
                         onClick: () => setCoachOpen(false),
                         "aria-label": "Close coach",
-                        children: /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(X, {
+                        children: /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(X, {
                           size: 18,
                           strokeWidth: 1.7
                         }, undefined, false, undefined, this)
@@ -32048,7 +32420,7 @@ function App() {
                   }, undefined, true, undefined, this)
                 ]
               }, undefined, true, undefined, this),
-              /* @__PURE__ */ jsx_dev_runtime10.jsxDEV(CoachChat, {
+              /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(CoachChat, {
                 messages: chat,
                 loading: chatLoading,
                 status: coachStatus,
@@ -32062,7 +32434,7 @@ function App() {
           }, undefined, true, undefined, this)
         ]
       }, undefined, true, undefined, this),
-      toast && /* @__PURE__ */ jsx_dev_runtime10.jsxDEV("div", {
+      toast && /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
         className: "toast",
         role: "status",
         children: toast
@@ -32072,8 +32444,10 @@ function App() {
 }
 
 // src/main.tsx
-var jsx_dev_runtime11 = __toESM(require_jsx_dev_runtime(), 1);
+var jsx_dev_runtime12 = __toESM(require_jsx_dev_runtime(), 1);
 var root = document.getElementById("root");
 if (!root)
   throw new Error("Root element was not found.");
-import_client.createRoot(root).render(/* @__PURE__ */ jsx_dev_runtime11.jsxDEV(App, {}, undefined, false, undefined, this));
+import_client.createRoot(root).render(/* @__PURE__ */ jsx_dev_runtime12.jsxDEV(LockGate, {
+  children: /* @__PURE__ */ jsx_dev_runtime12.jsxDEV(App, {}, undefined, false, undefined, this)
+}, undefined, false, undefined, this));
