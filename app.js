@@ -27510,18 +27510,19 @@ function ChessBoard({
   const [selected, setSelected] = import_react6.useState(null);
   const [pendingPromotion, setPendingPromotion] = import_react6.useState(null);
   const [carried, setCarried] = import_react6.useState(null);
+  const [dropSquare, setDropSquare] = import_react6.useState(null);
   const boardRef = import_react6.useRef(null);
   const dragRef = import_react6.useRef(null);
+  const dropRef = import_react6.useRef(null);
+  const suppressClickRef = import_react6.useRef(false);
   const carriedRef = import_react6.useRef(null);
   const carriedPos = import_react6.useRef(null);
   const endDragRef = import_react6.useRef(() => {});
   const targetSquares = import_react6.useMemo(() => legalMovesTo(game, selected), [selected, game]);
   import_react6.useEffect(() => {
-    dragRef.current = null;
-    carriedPos.current = null;
+    clearDrag();
     setSelected(null);
     setPendingPromotion(null);
-    setCarried(null);
   }, [fen]);
   const checkSquare = import_react6.useMemo(() => {
     if (!game.isCheck())
@@ -27542,19 +27543,16 @@ function ChessBoard({
   const canPlay = interactive && !disabled && !pendingPromotion;
   import_react6.useEffect(() => {
     if (carried && !canPlay) {
-      dragRef.current = null;
-      carriedPos.current = null;
-      setCarried(null);
+      clearDrag();
       setSelected(null);
     }
   }, [canPlay, carried]);
   import_react6.useLayoutEffect(() => {
     if (!carried)
       return;
-    const el = carriedRef.current;
     const pos = carriedPos.current;
-    if (el && pos)
-      el.style.transform = `translate(${pos.x}px, ${pos.y}px) translate(-50%, -50%) scale(1.08)`;
+    if (pos)
+      applyCarriedTransform(pos.x, pos.y);
   }, [carried]);
   import_react6.useEffect(() => {
     const onRelease = (event, cancelled) => endDragRef.current(event, cancelled);
@@ -27567,16 +27565,47 @@ function ChessBoard({
       window.removeEventListener("pointercancel", onCancel);
     };
   }, []);
+  function applyCarriedTransform(x, y) {
+    const el = carriedRef.current;
+    if (el)
+      el.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%) scale(1.08)`;
+  }
+  function setDropTarget(square) {
+    if (dropRef.current === square)
+      return;
+    dropRef.current = square;
+    setDropSquare(square);
+  }
+  function clearDrag() {
+    dragRef.current = null;
+    carriedPos.current = null;
+    setDropTarget(null);
+    setCarried(null);
+  }
   function placeCarried(clientX, clientY) {
     const rect = boardRef.current?.getBoundingClientRect();
     if (!rect)
       return;
-    const x = clientX - rect.left;
-    const y = clientY - rect.top;
+    const drag = dragRef.current;
+    const x = clientX - (drag?.grabX ?? 0) - rect.left;
+    const y = clientY - (drag?.grabY ?? 0) - rect.top;
     carriedPos.current = { x, y };
-    const el = carriedRef.current;
-    if (el)
-      el.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%) scale(1.08)`;
+    applyCarriedTransform(x, y);
+  }
+  function squareAt(clientX, clientY) {
+    const el = document.elementFromPoint(clientX, clientY);
+    const squareEl = el?.closest?.("[data-square]");
+    return squareEl?.dataset.square ?? null;
+  }
+  function commitMove(from, to) {
+    const mover = cellMap.get(from);
+    const promotionRank = mover?.color === "w" ? "8" : "1";
+    setSelected(null);
+    if (mover?.type === "p" && to[1] === promotionRank) {
+      setPendingPromotion({ from, to, color: mover.color });
+      return;
+    }
+    onMove?.({ from, to });
   }
   function handleBoardPointerDown(event) {
     if (!canPlay || dragRef.current)
@@ -27585,83 +27614,83 @@ function ChessBoard({
       return;
     const squareEl = event.target?.closest?.("[data-square]");
     const square = squareEl?.dataset.square;
-    if (!square)
+    if (!square || !squareEl)
       return;
     const piece = cellMap.get(square);
     if (!piece || piece.color !== game.turn())
       return;
-    dragRef.current = { pointerId: event.pointerId, from: square, startX: event.clientX, startY: event.clientY, moved: false };
+    const rect = squareEl.getBoundingClientRect();
+    dragRef.current = {
+      pointerId: event.pointerId,
+      from: square,
+      wasSelected: selected === square,
+      startX: event.clientX,
+      startY: event.clientY,
+      grabX: event.clientX - (rect.left + rect.width / 2),
+      grabY: event.clientY - (rect.top + rect.height / 2),
+      moved: false
+    };
+    try {
+      boardRef.current?.setPointerCapture(event.pointerId);
+    } catch {}
+    setSelected(square);
+    carriedPos.current = { x: 0, y: 0 };
+    placeCarried(event.clientX, event.clientY);
+    setCarried({ from: square, type: piece.type, color: piece.color });
+    suppressClickRef.current = true;
+    window.setTimeout(() => {
+      suppressClickRef.current = false;
+    }, 0);
   }
   function handleBoardPointerMove(event) {
     const drag = dragRef.current;
     if (!drag || drag.pointerId !== event.pointerId)
       return;
-    if (!drag.moved) {
-      if (Math.hypot(event.clientX - drag.startX, event.clientY - drag.startY) < DRAG_THRESHOLD)
-        return;
-      const piece = canPlay ? cellMap.get(drag.from) : null;
-      if (!piece) {
-        dragRef.current = null;
-        return;
-      }
+    if (!drag.moved && Math.hypot(event.clientX - drag.startX, event.clientY - drag.startY) >= DRAG_THRESHOLD) {
       drag.moved = true;
-      try {
-        boardRef.current?.setPointerCapture(event.pointerId);
-      } catch {}
-      setSelected(drag.from);
-      carriedPos.current = { x: 0, y: 0 };
-      placeCarried(event.clientX, event.clientY);
-      setCarried({ from: drag.from, type: piece.type, color: piece.color });
-      return;
     }
     placeCarried(event.clientX, event.clientY);
+    const over = squareAt(event.clientX, event.clientY);
+    setDropTarget(over && over !== drag.from && legalMovesTo(game, drag.from).has(over) ? over : null);
   }
   function endDrag(event, cancelled) {
     const drag = dragRef.current;
     if (!drag || drag.pointerId !== event.pointerId)
       return;
     dragRef.current = null;
-    if (drag.moved) {
-      try {
-        if (boardRef.current?.hasPointerCapture(event.pointerId))
-          boardRef.current.releasePointerCapture(event.pointerId);
-      } catch {}
-    }
-    if (!drag.moved)
-      return;
-    setCarried(null);
-    carriedPos.current = null;
+    try {
+      if (boardRef.current?.hasPointerCapture(event.pointerId))
+        boardRef.current.releasePointerCapture(event.pointerId);
+    } catch {}
+    clearDrag();
     if (cancelled || !canPlay) {
       setSelected(null);
       return;
     }
-    const dropEl = document.elementFromPoint(event.clientX, event.clientY);
-    const square = dropEl?.closest?.("[data-square]")?.dataset.square ?? null;
+    if (!drag.moved) {
+      setSelected(drag.wasSelected ? null : drag.from);
+      return;
+    }
+    const square = squareAt(event.clientX, event.clientY);
     if (!square || square === drag.from || !legalMovesTo(game, drag.from).has(square)) {
       setSelected(null);
       return;
     }
-    const mover = cellMap.get(drag.from);
-    const promotionRank = mover?.color === "w" ? "8" : "1";
-    if (mover?.type === "p" && square[1] === promotionRank) {
-      setSelected(null);
-      setPendingPromotion({ from: drag.from, to: square, color: mover.color });
-      return;
-    }
-    setSelected(null);
-    onMove?.({ from: drag.from, to: square });
+    commitMove(drag.from, square);
   }
   function handleLostPointerCapture(event) {
     const drag = dragRef.current;
-    if (!drag || drag.pointerId !== event.pointerId || !drag.moved)
+    if (!drag || drag.pointerId !== event.pointerId)
       return;
-    dragRef.current = null;
-    carriedPos.current = null;
-    setCarried(null);
+    clearDrag();
     setSelected(null);
   }
   endDragRef.current = endDrag;
   function handleSquareClick(square) {
+    if (suppressClickRef.current) {
+      suppressClickRef.current = false;
+      return;
+    }
     if (!canPlay)
       return;
     const piece = cellMap.get(square);
@@ -27675,15 +27704,7 @@ function ChessBoard({
       return;
     }
     if (targetSquares.has(square)) {
-      const mover = cellMap.get(selected);
-      const promotionRank = mover?.color === "w" ? "8" : "1";
-      if (mover?.type === "p" && square[1] === promotionRank) {
-        setPendingPromotion({ from: selected, to: square, color: mover.color });
-        return;
-      }
-      const from = selected;
-      setSelected(null);
-      onMove?.({ from, to: square });
+      commitMove(selected, square);
       return;
     }
     if (piece && piece.color === game.turn()) {
@@ -27732,6 +27753,7 @@ function ChessBoard({
             "board-square",
             dark ? "square-dark" : "square-light",
             isSelected ? "is-selected" : "",
+            dropSquare === square ? "is-drop-hover" : "",
             carried?.from === square ? "is-dragging-source" : "",
             isTarget ? isCapture ? "is-capture-target" : "is-target" : "",
             isLast ? "is-last" : "",
