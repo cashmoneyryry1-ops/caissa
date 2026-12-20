@@ -27224,7 +27224,7 @@ function randomSalt() {
   return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
 }
 function readAccounts() {
-  const out = {};
+  const out = Object.create(null);
   try {
     const raw = window.localStorage.getItem(ACCOUNTS_KEY);
     if (!raw)
@@ -27236,6 +27236,8 @@ function readAccounts() {
       const record = value;
       if (record && typeof record.userId === "string" && isValidUserId(record.userId) && typeof record.salt === "string" && typeof record.hash === "string" && record.hash.length === 64 && typeof record.rounds === "number" && Number.isInteger(record.rounds) && record.rounds >= 1 && record.rounds <= 1e6 && typeof record.createdAt === "number") {
         const id = normalizeUserId(record.userId);
+        if (id === LOCK_USER_ID)
+          continue;
         out[id] = {
           userId: id,
           salt: record.salt,
@@ -27260,9 +27262,9 @@ function verifyAccount(userId, password) {
   const id = normalizeUserId(userId);
   if (!id || !password)
     return false;
-  const account = readAccounts()[id];
-  if (account)
-    return verifyAccountRecord(account, id, password);
+  const accounts = readAccounts();
+  if (Object.hasOwn(accounts, id))
+    return verifyAccountRecord(accounts[id], id, password);
   return verifyLock(id, password);
 }
 function createAccount(userId, password) {
@@ -27276,7 +27278,7 @@ function createAccount(userId, password) {
   if (id === LOCK_USER_ID)
     return { ok: false, code: "taken" };
   const accounts = readAccounts();
-  if (accounts[id])
+  if (Object.hasOwn(accounts, id))
     return { ok: false, code: "taken" };
   const record = makeAccountRecord(id, password, randomSalt(), ACCOUNT_ROUNDS, Date.now());
   accounts[id] = record;
@@ -27294,15 +27296,18 @@ function hasStoredUnlock() {
     const session = parseSession(value);
     if (!session)
       return false;
-    const record = readAccounts()[session.userId];
-    return Boolean(record && constantTimeEqual(record.hash, session.hash));
+    const accounts = readAccounts();
+    if (!Object.hasOwn(accounts, session.userId))
+      return false;
+    return constantTimeEqual(accounts[session.userId].hash, session.hash);
   } catch {
     return false;
   }
 }
 function storeUnlock(userId) {
   const id = normalizeUserId(userId);
-  const record = readAccounts()[id];
+  const accounts = readAccounts();
+  const record = Object.hasOwn(accounts, id) ? accounts[id] : null;
   try {
     if (record)
       window.localStorage.setItem(UNLOCK_KEY, formatSession(record));
@@ -27318,6 +27323,13 @@ function clearUnlock() {
 
 // src/components/LockGate.tsx
 var jsx_dev_runtime3 = __toESM(require_jsx_dev_runtime(), 1);
+var SIGNUP_MESSAGES = {
+  missing: "Fill in the user ID and both password fields.",
+  "invalid-user": "Use 2 to 32 letters, digits, dots, dashes or underscores for the user ID.",
+  "weak-password": "Use 8 to 200 characters for the password.",
+  taken: "That user ID is already taken. Sign in instead, or pick another user ID.",
+  storage: "This browser will not let the app save the account. Allow site storage and try again."
+};
 var LockContext = import_react5.createContext(null);
 function useLockApp() {
   return import_react5.useContext(LockContext);
@@ -27364,15 +27376,15 @@ function LockGate({ children }) {
     const signingUp = mode === "signup";
     if (signingUp) {
       if (!user || !password || !confirm) {
-        setError("Fill in the user ID and both password fields.");
+        setError(SIGNUP_MESSAGES.missing);
         return;
       }
       if (!isValidUserId(user)) {
-        setError("Use 2 to 32 letters, digits, dots, dashes or underscores for the user ID.");
+        setError(SIGNUP_MESSAGES["invalid-user"]);
         return;
       }
       if (!isValidPassword(password)) {
-        setError("Use at least 8 characters for the password.");
+        setError(SIGNUP_MESSAGES["weak-password"]);
         return;
       }
       if (password !== confirm) {
@@ -27395,12 +27407,16 @@ function LockGate({ children }) {
           if (result.ok) {
             storeUnlock(user);
             ok = true;
+          } else if (result.code === "missing") {
+            message = SIGNUP_MESSAGES.missing;
+          } else if (result.code === "invalid-user") {
+            message = SIGNUP_MESSAGES["invalid-user"];
+          } else if (result.code === "weak-password") {
+            message = SIGNUP_MESSAGES["weak-password"];
           } else if (result.code === "taken") {
-            message = "That user ID is already taken. Sign in instead, or pick another user ID.";
-          } else if (result.code === "storage") {
-            message = "This browser will not let the app save the account. Allow site storage and try again.";
+            message = SIGNUP_MESSAGES.taken;
           } else {
-            message = "Check the user ID and password and try again.";
+            message = SIGNUP_MESSAGES.storage;
           }
         } else {
           ok = verifyAccount(user, password);
@@ -27493,6 +27509,7 @@ function LockGate({ children }) {
               type: "password",
               name: "password",
               autoComplete: signingUp ? "new-password" : "current-password",
+              maxLength: MAX_PASSWORD_LENGTH,
               value: password,
               onChange: (event) => {
                 setPassword(event.target.value);
@@ -27503,7 +27520,7 @@ function LockGate({ children }) {
             }, undefined, false, undefined, this),
             signingUp && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("small", {
               className: "lock-hint",
-              children: "At least 8 characters."
+              children: "8 to 200 characters."
             }, undefined, false, undefined, this)
           ]
         }, undefined, true, undefined, this),
@@ -27517,6 +27534,7 @@ function LockGate({ children }) {
               type: "password",
               name: "confirm",
               autoComplete: "new-password",
+              maxLength: MAX_PASSWORD_LENGTH,
               value: confirm,
               onChange: (event) => {
                 setConfirm(event.target.value);
