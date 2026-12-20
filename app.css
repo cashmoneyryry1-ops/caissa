@@ -628,9 +628,9 @@ h1, h2, h3, h4, p {
   border-color: #d2ab6366;
 }
 
-.sidebar-coach-btn > svg {
-  color: var(--gold-bright);
+.sidebar-coach-btn .coach-avatar {
   flex: none;
+  box-shadow: 0 0 0 2px #d2ab6359, 0 4px 10px #0000004d;
 }
 
 .sidebar-coach-copy {
@@ -738,6 +738,10 @@ h1, h2, h3, h4, p {
   background: var(--gold);
   border-color: var(--gold-bright);
   color: #1b140a;
+}
+
+.topbar-coach .coach-avatar {
+  box-shadow: 0 0 0 1px #d2ab638c;
 }
 
 .mobile-nav {
@@ -1218,12 +1222,32 @@ h1, h2, h3, h4, p {
 }
 
 .chat-mark {
+  display: inline-flex;
   flex: none;
   margin-top: 1px;
 }
 
-.chat-mark .crest {
-  box-shadow: 0 0 0 2px #d2ab6324, 0 4px 10px #0000004d;
+.coach-avatar {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  background: #f4f1ec;
+  border-radius: 50%;
+  flex: none;
+  box-shadow: 0 0 0 2px #d2ab6366, 0 4px 10px #00000052;
+}
+
+.coach-avatar img {
+  position: absolute;
+  display: block;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+  width: 133%;
+  max-width: none;
+  height: 133%;
+  top: -5%;
+  left: -22%;
 }
 
 .chat-bubble {
@@ -5759,6 +5783,46 @@ h1, h2, h3, h4, p {
 .lock-field input:-webkit-autofill {
   -webkit-text-fill-color: var(--ivory);
   transition: background-color 9999s;
+}
+
+.lock-field input:disabled {
+  opacity: .7;
+}
+
+.lock-hint {
+  display: block;
+  color: var(--muted-2);
+  margin-top: 6px;
+  font-size: 10.5px;
+  line-height: 1.4;
+}
+
+.lock-switch {
+  color: var(--muted);
+  margin: 16px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.lock-switch-btn {
+  color: var(--gold-bright);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-weight: 700;
+}
+
+.lock-switch-btn:hover:not(:disabled) {
+  color: var(--ivory);
+}
+
+.lock-switch-btn:disabled {
+  opacity: .6;
+  cursor: default;
 }
 
 .lock-error {

@@ -26737,6 +26737,18 @@ function Crest({
     }, undefined, false, undefined, this)
   }, undefined, false, undefined, this);
 }
+function CoachAvatar({ size = 32, className = "" }) {
+  return /* @__PURE__ */ jsx_dev_runtime.jsxDEV("span", {
+    className: `coach-avatar ${className}`,
+    style: { width: size, height: size },
+    "aria-hidden": "true",
+    children: /* @__PURE__ */ jsx_dev_runtime.jsxDEV("img", {
+      src: "/nora.png",
+      alt: "",
+      draggable: false
+    }, undefined, false, undefined, this)
+  }, undefined, false, undefined, this);
+}
 function Monogram({
   letter,
   tone = "gold",
@@ -26781,9 +26793,8 @@ function CoachMark({ small = false }) {
   return /* @__PURE__ */ jsx_dev_runtime2.jsxDEV("span", {
     className: `chat-mark ${small ? "chat-mark-small" : ""}`,
     "aria-hidden": "true",
-    children: /* @__PURE__ */ jsx_dev_runtime2.jsxDEV(Crest, {
-      size: small ? 24 : 28,
-      piece: "wN"
+    children: /* @__PURE__ */ jsx_dev_runtime2.jsxDEV(CoachAvatar, {
+      size: small ? 24 : 30
     }, undefined, false, undefined, this)
   }, undefined, false, undefined, this);
 }
@@ -26829,7 +26840,7 @@ function CoachChat({
                 children: [
                   /* @__PURE__ */ jsx_dev_runtime2.jsxDEV("div", {
                     className: "chat-speaker",
-                    children: "Coach"
+                    children: "Nora"
                   }, undefined, false, undefined, this),
                   /* @__PURE__ */ jsx_dev_runtime2.jsxDEV("p", {
                     children: intro
@@ -26856,7 +26867,7 @@ function CoachChat({
                   /* @__PURE__ */ jsx_dev_runtime2.jsxDEV("div", {
                     className: "chat-speaker",
                     children: [
-                      "Coach",
+                      "Nora",
                       message.fallback && /* @__PURE__ */ jsx_dev_runtime2.jsxDEV("span", {
                         className: "speaker-note",
                         children: "Engine note"
@@ -26897,7 +26908,7 @@ function CoachChat({
                 children: [
                   /* @__PURE__ */ jsx_dev_runtime2.jsxDEV("div", {
                     className: "chat-speaker",
-                    children: "Coach"
+                    children: "Nora"
                   }, undefined, false, undefined, this),
                   /* @__PURE__ */ jsx_dev_runtime2.jsxDEV("div", {
                     className: "thinking-line",
@@ -26953,7 +26964,7 @@ function CoachChat({
             rows: 1,
             maxLength: 600,
             placeholder,
-            "aria-label": "Message the coach",
+            "aria-label": "Message Nora",
             disabled
           }, undefined, false, undefined, this),
           /* @__PURE__ */ jsx_dev_runtime2.jsxDEV("button", {
@@ -27146,34 +27157,157 @@ function lockDigest(userId, password, salt, rounds) {
   }
   return bytesToHex(digest);
 }
+var USER_ID_PATTERN = /^[a-z0-9_.-]{2,32}$/;
+var MIN_PASSWORD_LENGTH = 8;
+var MAX_PASSWORD_LENGTH = 200;
+function normalizeUserId(raw) {
+  return raw.trim().toLowerCase();
+}
+function isValidUserId(raw) {
+  return USER_ID_PATTERN.test(normalizeUserId(raw));
+}
+function isValidPassword(password) {
+  return password.length >= MIN_PASSWORD_LENGTH && password.length <= MAX_PASSWORD_LENGTH;
+}
+function constantTimeEqual(a, b) {
+  if (a.length !== b.length)
+    return false;
+  let diff = 0;
+  for (let i = 0;i < a.length; i++)
+    diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
+function makeAccountRecord(userId, password, salt, rounds, createdAt) {
+  const id = normalizeUserId(userId);
+  return { userId: id, salt, rounds, hash: lockDigest(id, password, salt, rounds), createdAt };
+}
+function verifyAccountRecord(record, userId, password) {
+  if (normalizeUserId(userId) !== record.userId)
+    return false;
+  return constantTimeEqual(lockDigest(record.userId, password, record.salt, record.rounds), record.hash);
+}
+function formatSession(record) {
+  return `local:${record.userId}:${record.hash}`;
+}
+function parseSession(value) {
+  if (!value.startsWith("local:"))
+    return null;
+  const rest = value.slice("local:".length);
+  const split = rest.indexOf(":");
+  if (split <= 0 || split === rest.length - 1)
+    return null;
+  return { userId: rest.slice(0, split), hash: rest.slice(split + 1) };
+}
 
 // src/lib/lock.ts
 var UNLOCK_KEY = "caissa-unlock-v1";
+var ACCOUNTS_KEY = "caissa-accounts-v1";
+var ACCOUNT_ROUNDS = 120000;
 var LOCAL_HOSTS = new Set(["localhost", "127.0.0.1", "::1", "[::1]"]);
 function isHostedCopy() {
   return typeof window !== "undefined" && !LOCAL_HOSTS.has(window.location.hostname);
 }
 function verifyLock(userId, password) {
-  if (userId.trim().toLowerCase() !== LOCK_USER_ID)
+  if (normalizeUserId(userId) !== LOCK_USER_ID)
     return false;
   const digest = lockDigest(userId, password, LOCK_SALT, LOCK_ROUNDS);
-  if (digest.length !== LOCK_PASSWORD_HASH.length)
-    return false;
-  let diff = 0;
-  for (let i = 0;i < digest.length; i++)
-    diff |= digest.charCodeAt(i) ^ LOCK_PASSWORD_HASH.charCodeAt(i);
-  return diff === 0;
+  return constantTimeEqual(digest, LOCK_PASSWORD_HASH);
 }
-function hasStoredUnlock() {
+function randomSalt() {
+  const bytes = new Uint8Array(16);
+  const source = typeof globalThis !== "undefined" ? globalThis.crypto : undefined;
+  if (source && typeof source.getRandomValues === "function")
+    source.getRandomValues(bytes);
+  else
+    for (let i = 0;i < bytes.length; i++)
+      bytes[i] = Math.floor(Math.random() * 256);
+  return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+}
+function readAccounts() {
+  const out = {};
   try {
-    return window.localStorage.getItem(UNLOCK_KEY) === LOCK_PASSWORD_HASH;
+    const raw = window.localStorage.getItem(ACCOUNTS_KEY);
+    if (!raw)
+      return out;
+    const data = JSON.parse(raw);
+    if (!data || typeof data !== "object")
+      return out;
+    for (const value of Object.values(data)) {
+      const record = value;
+      if (record && typeof record.userId === "string" && isValidUserId(record.userId) && typeof record.salt === "string" && typeof record.hash === "string" && record.hash.length === 64 && typeof record.rounds === "number" && Number.isInteger(record.rounds) && record.rounds >= 1 && record.rounds <= 1e6 && typeof record.createdAt === "number") {
+        const id = normalizeUserId(record.userId);
+        out[id] = {
+          userId: id,
+          salt: record.salt,
+          rounds: record.rounds,
+          hash: record.hash,
+          createdAt: record.createdAt
+        };
+      }
+    }
+  } catch {}
+  return out;
+}
+function writeAccounts(accounts) {
+  try {
+    window.localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts));
+    return true;
   } catch {
     return false;
   }
 }
-function storeUnlock() {
+function verifyAccount(userId, password) {
+  const id = normalizeUserId(userId);
+  if (!id || !password)
+    return false;
+  const account = readAccounts()[id];
+  if (account)
+    return verifyAccountRecord(account, id, password);
+  return verifyLock(id, password);
+}
+function createAccount(userId, password) {
+  const id = normalizeUserId(userId);
+  if (!id || !password)
+    return { ok: false, code: "missing" };
+  if (!isValidUserId(id))
+    return { ok: false, code: "invalid-user" };
+  if (!isValidPassword(password))
+    return { ok: false, code: "weak-password" };
+  if (id === LOCK_USER_ID)
+    return { ok: false, code: "taken" };
+  const accounts = readAccounts();
+  if (accounts[id])
+    return { ok: false, code: "taken" };
+  const record = makeAccountRecord(id, password, randomSalt(), ACCOUNT_ROUNDS, Date.now());
+  accounts[id] = record;
+  if (!writeAccounts(accounts))
+    return { ok: false, code: "storage" };
+  return { ok: true };
+}
+function hasStoredUnlock() {
   try {
-    window.localStorage.setItem(UNLOCK_KEY, LOCK_PASSWORD_HASH);
+    const value = window.localStorage.getItem(UNLOCK_KEY);
+    if (!value)
+      return false;
+    if (value === LOCK_PASSWORD_HASH)
+      return true;
+    const session = parseSession(value);
+    if (!session)
+      return false;
+    const record = readAccounts()[session.userId];
+    return Boolean(record && constantTimeEqual(record.hash, session.hash));
+  } catch {
+    return false;
+  }
+}
+function storeUnlock(userId) {
+  const id = normalizeUserId(userId);
+  const record = readAccounts()[id];
+  try {
+    if (record)
+      window.localStorage.setItem(UNLOCK_KEY, formatSession(record));
+    else if (id === LOCK_USER_ID)
+      window.localStorage.setItem(UNLOCK_KEY, LOCK_PASSWORD_HASH);
   } catch {}
 }
 function clearUnlock() {
@@ -27191,26 +27325,61 @@ function useLockApp() {
 function LockGate({ children }) {
   const gated = isHostedCopy();
   const [unlocked, setUnlocked] = import_react5.useState(() => !gated || hasStoredUnlock());
+  const [mode, setMode] = import_react5.useState("unlock");
   const [userId, setUserId] = import_react5.useState("");
   const [password, setPassword] = import_react5.useState("");
+  const [confirm, setConfirm] = import_react5.useState("");
   const [error, setError] = import_react5.useState("");
   const [busy, setBusy] = import_react5.useState(false);
   const busyRef = import_react5.useRef(false);
+  const userRef = import_react5.useRef(null);
+  import_react5.useEffect(() => {
+    if (!unlocked)
+      userRef.current?.focus();
+  }, [mode, unlocked]);
   const lock = import_react5.useCallback(() => {
     clearUnlock();
     busyRef.current = false;
     setBusy(false);
+    setMode("unlock");
     setPassword("");
+    setConfirm("");
     setError("");
     setUnlocked(false);
     window.scrollTo({ top: 0, behavior: "auto" });
   }, []);
+  const switchMode = () => {
+    if (busyRef.current)
+      return;
+    setMode((current) => current === "unlock" ? "signup" : "unlock");
+    setPassword("");
+    setConfirm("");
+    setError("");
+  };
   const submit = (event) => {
     event.preventDefault();
     if (busyRef.current)
       return;
     const user = userId.trim();
-    if (!user || !password) {
+    const signingUp = mode === "signup";
+    if (signingUp) {
+      if (!user || !password || !confirm) {
+        setError("Fill in the user ID and both password fields.");
+        return;
+      }
+      if (!isValidUserId(user)) {
+        setError("Use 2 to 32 letters, digits, dots, dashes or underscores for the user ID.");
+        return;
+      }
+      if (!isValidPassword(password)) {
+        setError("Use at least 8 characters for the password.");
+        return;
+      }
+      if (password !== confirm) {
+        setError("The two passwords are not the same.");
+        return;
+      }
+    } else if (!user || !password) {
       setError("Enter your user ID and password.");
       return;
     }
@@ -27219,19 +27388,39 @@ function LockGate({ children }) {
     setBusy(true);
     window.setTimeout(() => {
       let ok = false;
+      let message = "";
       try {
-        ok = verifyLock(user, password);
+        if (signingUp) {
+          const result = createAccount(user, password);
+          if (result.ok) {
+            storeUnlock(user);
+            ok = true;
+          } else if (result.code === "taken") {
+            message = "That user ID is already taken. Sign in instead, or pick another user ID.";
+          } else if (result.code === "storage") {
+            message = "This browser will not let the app save the account. Allow site storage and try again.";
+          } else {
+            message = "Check the user ID and password and try again.";
+          }
+        } else {
+          ok = verifyAccount(user, password);
+          if (ok)
+            storeUnlock(user);
+          else
+            message = "That user ID or password is not correct.";
+        }
       } catch {
         ok = false;
+        message = signingUp ? "The account could not be created. Try again." : "That user ID or password is not correct.";
       }
       busyRef.current = false;
       setBusy(false);
       setPassword("");
+      setConfirm("");
       if (ok) {
-        storeUnlock();
         setUnlocked(true);
       } else {
-        setError("That user ID or password is not correct.");
+        setError(message);
       }
     }, 40);
   };
@@ -27241,6 +27430,7 @@ function LockGate({ children }) {
       children
     }, undefined, false, undefined, this);
   }
+  const signingUp = mode === "signup";
   return /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("main", {
     className: "lock-screen",
     children: /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("form", {
@@ -27257,7 +27447,7 @@ function LockGate({ children }) {
         }, undefined, false, undefined, this),
         /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
           className: "lock-eyebrow",
-          children: "Private chess practice"
+          children: signingUp ? "Create your account" : "Private chess practice"
         }, undefined, false, undefined, this),
         /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("h1", {
           className: "lock-title",
@@ -27266,7 +27456,7 @@ function LockGate({ children }) {
         }, undefined, false, undefined, this),
         /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("p", {
           className: "lock-lede",
-          children: "This copy is locked. Enter your user ID and password to open it."
+          children: signingUp ? "Pick a user ID and a password. The account is kept in this browser." : "This copy is locked. Enter your user ID and password to open it."
         }, undefined, false, undefined, this),
         /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("label", {
           className: "lock-field",
@@ -27275,6 +27465,7 @@ function LockGate({ children }) {
               children: "User ID"
             }, undefined, false, undefined, this),
             /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("input", {
+              ref: userRef,
               type: "text",
               name: "userid",
               autoComplete: "username",
@@ -27287,6 +27478,7 @@ function LockGate({ children }) {
                 if (error)
                   setError("");
               },
+              disabled: busy,
               autoFocus: true
             }, undefined, false, undefined, this)
           ]
@@ -27300,13 +27492,38 @@ function LockGate({ children }) {
             /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("input", {
               type: "password",
               name: "password",
-              autoComplete: "current-password",
+              autoComplete: signingUp ? "new-password" : "current-password",
               value: password,
               onChange: (event) => {
                 setPassword(event.target.value);
                 if (error)
                   setError("");
-              }
+              },
+              disabled: busy
+            }, undefined, false, undefined, this),
+            signingUp && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("small", {
+              className: "lock-hint",
+              children: "At least 8 characters."
+            }, undefined, false, undefined, this)
+          ]
+        }, undefined, true, undefined, this),
+        signingUp && /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("label", {
+          className: "lock-field",
+          children: [
+            /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("span", {
+              children: "Repeat password"
+            }, undefined, false, undefined, this),
+            /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("input", {
+              type: "password",
+              name: "confirm",
+              autoComplete: "new-password",
+              value: confirm,
+              onChange: (event) => {
+                setConfirm(event.target.value);
+                if (error)
+                  setError("");
+              },
+              disabled: busy
             }, undefined, false, undefined, this)
           ]
         }, undefined, true, undefined, this),
@@ -27319,11 +27536,25 @@ function LockGate({ children }) {
           type: "submit",
           className: "lock-submit",
           disabled: busy,
-          children: busy ? "Checking…" : "Unlock"
+          children: busy ? signingUp ? "Creating…" : "Checking…" : signingUp ? "Create account" : "Unlock"
         }, undefined, false, undefined, this),
         /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("p", {
+          className: "lock-switch",
+          children: [
+            signingUp ? "Already have an account?" : "New here?",
+            " ",
+            /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("button", {
+              type: "button",
+              className: "lock-switch-btn",
+              onClick: switchMode,
+              disabled: busy,
+              children: signingUp ? "Sign in" : "Create an account"
+            }, undefined, false, undefined, this)
+          ]
+        }, undefined, true, undefined, this),
+        /* @__PURE__ */ jsx_dev_runtime3.jsxDEV("p", {
           className: "lock-foot",
-          children: "Progress stays in this browser. Nothing is uploaded."
+          children: "Accounts and progress stay in this browser. Nothing is uploaded."
         }, undefined, false, undefined, this)
       ]
     }, undefined, true, undefined, this)
@@ -29012,7 +29243,7 @@ function PlayPage({
           }, undefined, true, undefined, this),
           /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("aside", {
             className: "study-panel",
-            "aria-label": "Coach and moves",
+            "aria-label": "Nora and moves",
             children: [
               /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("div", {
                 className: "panel-tabs",
@@ -29028,7 +29259,7 @@ function PlayPage({
                         "aria-selected": sideTab === "coach",
                         className: `panel-tab ${sideTab === "coach" ? "is-active" : ""}`,
                         onClick: () => setSideTab("coach"),
-                        children: "Coach"
+                        children: "Nora"
                       }, undefined, false, undefined, this),
                       /* @__PURE__ */ jsx_dev_runtime6.jsxDEV("button", {
                         type: "button",
@@ -31422,7 +31653,7 @@ function ArchivePage({ games, archiveRequest, registerCoachContext, onUpdateGame
                                   size: 15,
                                   strokeWidth: 1.8
                                 }, undefined, false, undefined, this),
-                                "Ask the coach about this game"
+                                "Ask Nora about this game"
                               ]
                             }, undefined, true, undefined, this)
                           }, undefined, false, undefined, this),
@@ -32360,15 +32591,14 @@ function App() {
                 className: "sidebar-coach-btn",
                 onClick: () => setCoachOpen(true),
                 children: [
-                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(MessageCircle, {
-                    size: 17,
-                    strokeWidth: 1.8
+                  /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(CoachAvatar, {
+                    size: 30
                   }, undefined, false, undefined, this),
                   /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                     className: "sidebar-coach-copy",
                     children: [
                       /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("strong", {
-                        children: "Coach"
+                        children: "Nora"
                       }, undefined, false, undefined, this),
                       /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(ModelBadge, {
                         status: coachStatus
@@ -32454,14 +32684,14 @@ function App() {
                     type: "button",
                     className: "topbar-coach",
                     onClick: () => setCoachOpen(true),
+                    "aria-label": "Ask Nora, the chess coach",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(MessageCircle, {
-                        size: 14,
-                        strokeWidth: 1.8
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(CoachAvatar, {
+                        size: 18
                       }, undefined, false, undefined, this),
                       /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("span", {
                         className: "topbar-coach-label",
-                        children: "Ask coach"
+                        children: "Ask Nora"
                       }, undefined, false, undefined, this)
                     ]
                   }, undefined, true, undefined, this)
@@ -32556,7 +32786,7 @@ function App() {
           }, undefined, false, undefined, this),
           /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("aside", {
             className: "coach-drawer",
-            "aria-label": "Coach",
+            "aria-label": "Nora, the chess coach",
             children: [
               /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                 className: "drawer-head",
@@ -32564,9 +32794,8 @@ function App() {
                   /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                     className: "drawer-identity",
                     children: [
-                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(Crest, {
-                        size: 36,
-                        piece: "wN"
+                      /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(CoachAvatar, {
+                        size: 42
                       }, undefined, false, undefined, this),
                       /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("div", {
                         children: [
@@ -32575,7 +32804,7 @@ function App() {
                             children: coachStatus?.mode === "builtin" ? "Built-in chess coach" : "Local chess coach"
                           }, undefined, false, undefined, this),
                           /* @__PURE__ */ jsx_dev_runtime11.jsxDEV("h2", {
-                            children: "Coach"
+                            children: "Nora"
                           }, undefined, false, undefined, this)
                         ]
                       }, undefined, true, undefined, this)
@@ -32591,7 +32820,7 @@ function App() {
                         type: "button",
                         className: "icon-btn",
                         onClick: () => setCoachOpen(false),
-                        "aria-label": "Close coach",
+                        "aria-label": "Close chat",
                         children: /* @__PURE__ */ jsx_dev_runtime11.jsxDEV(X, {
                           size: 18,
                           strokeWidth: 1.7
