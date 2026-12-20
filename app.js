@@ -20023,11 +20023,7 @@ function lessonIdea(notes) {
   const lesson = notes[0];
   if (!lesson)
     return "";
-  const summary = sentence(lesson.summary);
-  const point = lesson.keyPoints[0] ?? "";
-  const lead = point.toLowerCase().slice(0, 24);
-  const extra = point && !(lead && summary.toLowerCase().includes(lead)) ? ` ${sentence(point)}` : "";
-  return `One idea from the lesson on ${lesson.title.toLowerCase()}: ${summary}${extra}`;
+  return `One idea from the lesson on ${lesson.title.toLowerCase()}: ${sentence(lesson.summary)}`;
 }
 function focusLine(context) {
   const player = context?.player;
