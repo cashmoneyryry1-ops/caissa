@@ -27282,7 +27282,11 @@ function LockGate({ children }) {
               autoCorrect: "off",
               spellCheck: false,
               value: userId,
-              onChange: (event) => setUserId(event.target.value),
+              onChange: (event) => {
+                setUserId(event.target.value);
+                if (error)
+                  setError("");
+              },
               autoFocus: true
             }, undefined, false, undefined, this)
           ]
@@ -27298,7 +27302,11 @@ function LockGate({ children }) {
               name: "password",
               autoComplete: "current-password",
               value: password,
-              onChange: (event) => setPassword(event.target.value)
+              onChange: (event) => {
+                setPassword(event.target.value);
+                if (error)
+                  setError("");
+              }
             }, undefined, false, undefined, this)
           ]
         }, undefined, true, undefined, this),
