@@ -19901,9 +19901,32 @@ var STOP_WORDS = new Set([
   "any",
   "from"
 ]);
+function stemWord(word) {
+  let s = word.toLowerCase();
+  for (let pass = 0;pass < 2; pass++) {
+    if (s.length > 5 && s.endsWith("ing")) {
+      s = s.slice(0, -3);
+      if (/([bcdfghjklmnpqrstvwxz])\1$/.test(s))
+        s = s.slice(0, -1);
+    } else if (s.length > 4 && s.endsWith("ed")) {
+      s = s.slice(0, -2);
+      if (/([bcdfghjklmnpqrstvwxz])\1$/.test(s))
+        s = s.slice(0, -1);
+    } else if (s.length > 3 && s.endsWith("s") && !s.endsWith("ss")) {
+      s = s.slice(0, -1);
+      continue;
+    } else {
+      break;
+    }
+  }
+  if (s.length > 3 && s.endsWith("e"))
+    s = s.slice(0, -1);
+  return s;
+}
 function retrieveLessons(query, tags = [], limit = 2) {
   const q = query.toLowerCase();
   const words = q.split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !STOP_WORDS.has(w));
+  const stems = new Set(words.map(stemWord));
   const tagSet = new Set(tags.map((tag) => tag.toLowerCase()));
   const scored = LESSONS.map((lesson) => {
     let score = 0;
@@ -19911,16 +19934,15 @@ function retrieveLessons(query, tags = [], limit = 2) {
       const k = keyword.toLowerCase();
       if (k.includes(" ") && q.includes(k))
         score += 5;
-      else if (words.includes(k))
+      else if (stems.has(stemWord(k)))
         score += 3;
     }
     if (tagSet.has(lesson.id) || lesson.motif && tagSet.has(lesson.motif))
       score += 7;
-    for (const word of words) {
-      if (word.length >= 4 && lesson.title.toLowerCase().includes(word))
+    const titleStems = new Set(lesson.title.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length >= 3).map(stemWord));
+    for (const stem of stems) {
+      if (titleStems.has(stem))
         score += 2;
-      if (lesson.summary.toLowerCase().includes(word))
-        score += 1;
     }
     return { lesson, score };
   }).filter((item) => item.score > 0);
@@ -20001,8 +20023,11 @@ function lessonIdea(notes) {
   const lesson = notes[0];
   if (!lesson)
     return "";
-  const point = lesson.keyPoints[0] ? ` ${sentence(lesson.keyPoints[0])}` : "";
-  return `One idea from the lesson on ${lesson.title.toLowerCase()}: ${sentence(lesson.summary)}${point}`;
+  const summary = sentence(lesson.summary);
+  const point = lesson.keyPoints[0] ?? "";
+  const lead = point.toLowerCase().slice(0, 24);
+  const extra = point && !(lead && summary.toLowerCase().includes(lead)) ? ` ${sentence(point)}` : "";
+  return `One idea from the lesson on ${lesson.title.toLowerCase()}: ${summary}${extra}`;
 }
 function focusLine(context) {
   const player = context?.player;
@@ -20016,25 +20041,51 @@ function focusLine(context) {
     bits.push(`Your main focus is ${sentence(player.focus)}`);
   return bits.join(" ");
 }
+function turningPoint(note) {
+  const keyPart = note.split("Key moments: ")[1];
+  if (!keyPart)
+    return "";
+  const first = keyPart.split("; Move ")[0];
+  const head = first.match(/^Move (.+?) by (the player|the opponent) \(([^,]+), lost [^;]+; best was ([^)]+)\)/);
+  if (!head)
+    return "";
+  const who = head[2] === "the player" ? "your move" : "your opponent's move";
+  const why = first.match(/Why: (.*?)(?: Causes:|$)/)?.[1]?.trim() ?? "";
+  let line = `The turning point was move ${head[1]} (${who}, ${head[3]})`;
+  if (!why && head[4])
+    line += `; the engine preferred ${head[4]}`;
+  line += ".";
+  if (why)
+    line += ` ${sentence(why)}`;
+  const lookFor = (first.split("Look for next time: ")[1] ?? "").replace(/\.+\s*$/, "").trim();
+  if (lookFor)
+    line += ` Look for next time: ${sentence(lookFor)}`;
+  return line;
+}
 function noteSummary(note, page) {
   const out = [];
   if (page === "archive") {
     const game = note.match(/saved game of (\d+) move(?:s)? against (.+?) \((.+?), (.+?)\)/);
     if (game)
       out.push(`You played ${game[1]} moves against ${game[2]}. The result was ${game[3]} (${game[4]}).`);
-    const opening = note.match(/The game began as ([^.]+)\./);
-    if (opening)
-      out.push(`The game began as ${opening[1]}.`);
+    const turn = turningPoint(note);
+    if (turn)
+      out.push(turn);
     const accuracy = note.match(/player accuracy (\d+)%, opponent accuracy (\d+)%/);
-    if (accuracy)
-      out.push(`Engine accuracy: you ${accuracy[1]}%, your opponent ${accuracy[2]}%.`);
-    const blunders = note.match(/Player move counts: (\d+) blunders, (\d+) mistakes, (\d+) inaccuracies, (\d+) best moves\./);
-    if (blunders) {
-      out.push(`Your moves: ${blunders[1]} blunders, ${blunders[2]} mistakes, ${blunders[3]} inaccuracies and ${blunders[4]} best moves.`);
+    if (accuracy) {
+      let line = `Engine accuracy: you ${accuracy[1]}%, your opponent ${accuracy[2]}%.`;
+      const counts = note.match(/Player move counts: (\d+) blunders, (\d+) mistakes, (\d+) inaccuracies, (\d+) best moves\./);
+      if (counts) {
+        line += ` Your moves: ${counts[1]} blunders, ${counts[2]} mistakes, ${counts[3]} inaccuracies and ${counts[4]} best moves.`;
+      }
+      out.push(line);
     }
     const causes = [...note.matchAll(/Causes: ([^.]+)\./g)].map((match) => match[1]);
     if (causes.length > 0)
-      out.push(`The review found these causes: ${Array.from(new Set(causes)).join(", ")}.`);
+      out.push(`Causes found in the review: ${Array.from(new Set(causes)).join(", ")}.`);
+    const opening = note.match(/The game began as ([^.]+)\./);
+    if (opening)
+      out.push(`The game began as ${opening[1]}.`);
   } else if (page === "openings") {
     const opening = note.match(/studying (.+?) \((.+?), (.+?)\)\./);
     if (opening)
@@ -20052,7 +20103,7 @@ function noteSummary(note, page) {
   }
   if (out.length === 0)
     return "";
-  return out.slice(0, 4).join(" ");
+  return out.slice(0, 6).join(" ");
 }
 function builtinCoachReply(messages, context) {
   const history = (Array.isArray(messages) ? messages : []).filter((m) => (m.role === "user" || m.role === "assistant") && typeof m.content === "string").slice(-8);
@@ -20089,6 +20140,48 @@ function builtinCoachReply(messages, context) {
     parts.push(hasMove ? "What will you check before you make your next move?" : "What do you think your opponent wants to do next?");
     return reply(parts.join(" "), Boolean(idea));
   }
+  const profileParts = () => {
+    const parts = [];
+    if (focus)
+      parts.push(focus);
+    else if (hasNote)
+      parts.push(sentence(noteSummary(context?.note ?? "", page) || (context?.note ?? "")));
+    else
+      parts.push("Your profile has no results yet, so there is nothing to rank.");
+    if (idea)
+      parts.push(idea);
+    if (player?.weaknesses?.length && player.weaknesses.length > 1) {
+      parts.push(`Other patterns in your games: ${player.weaknesses.slice(1, 3).join(", ")}.`);
+    }
+    return parts;
+  };
+  if (page === "practice") {
+    const summary = noteSummary(context?.note ?? "", page);
+    if (asksPractice && focus) {
+      const parts = [focus];
+      if (idea)
+        parts.push(idea);
+      parts.push("Which move would you like to look at first?");
+      return reply(parts.join(" "), Boolean(idea));
+    }
+    const parts = [];
+    if (summary)
+      parts.push(summary);
+    if (idea)
+      parts.push(idea);
+    if (focus)
+      parts.push(focus);
+    if (parts.length === 0) {
+      parts.push("Look at every check, capture and threat in the position before you choose a move.");
+    }
+    parts.push("What is the first forcing move you see?");
+    return reply(parts.join(" "), Boolean(idea));
+  }
+  if (asksPractice) {
+    const parts = profileParts();
+    parts.push("Which of these would you like to practise first?");
+    return reply(parts.join(" "), Boolean(idea));
+  }
   if (page === "archive" && hasNote) {
     const summary = noteSummary(context?.note ?? "", page);
     const parts = [];
@@ -20115,41 +20208,8 @@ function builtinCoachReply(messages, context) {
     parts.push("What is the main job of your pieces in this opening?");
     return reply(parts.join(" "), Boolean(idea));
   }
-  if (page === "practice") {
-    const summary = noteSummary(context?.note ?? "", page);
-    if (asksPractice && focus) {
-      const parts = [focus];
-      if (idea)
-        parts.push(idea);
-      parts.push("Which move would you like to look at first?");
-      return reply(parts.join(" "), Boolean(idea));
-    }
-    const parts = [];
-    if (summary)
-      parts.push(summary);
-    if (idea)
-      parts.push(idea);
-    if (focus)
-      parts.push(focus);
-    if (parts.length === 0) {
-      parts.push("Look at every check, capture and threat in the position before you choose a move.");
-    }
-    parts.push("What is the first forcing move you see?");
-    return reply(parts.join(" "), Boolean(idea));
-  }
-  if (asksPractice || page === "progress" || asksIdea) {
-    const parts = [];
-    if (focus)
-      parts.push(focus);
-    else if (hasNote)
-      parts.push(sentence(noteSummary(context?.note ?? "", page) || (context?.note ?? "")));
-    else
-      parts.push("Your profile has no results yet, so there is nothing to rank.");
-    if (idea)
-      parts.push(idea);
-    if (player?.weaknesses?.length && player.weaknesses.length > 1) {
-      parts.push(`Other patterns in your games: ${player.weaknesses.slice(1, 3).join(", ")}.`);
-    }
+  if (page === "progress" || asksIdea) {
+    const parts = profileParts();
     parts.push("Which of these would you like to practise first?");
     return reply(parts.join(" "), Boolean(idea));
   }
@@ -31639,8 +31699,9 @@ function App() {
     if (opts?.countAsGame) {
       setProgress((prev) => applyGameResult(bumpActivity(prev, "games", 1), game));
     }
-    if (opts?.reviewed)
-      setProgress((prev) => bumpActivity(prev, "reviews", 1));
+    if (opts?.reviewed) {
+      setProgress((prev) => applyReviewQuality(bumpActivity(prev, "reviews", 1), game));
+    }
   }, []);
   const handleUpdateGame = import_react11.useCallback((game, opts) => {
     setGames((prev) => prev.map((g) => g.id === game.id ? game : g));
