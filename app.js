@@ -27407,6 +27407,17 @@ var ARROW_COLORS = {
   wine: "#c56a5b",
   ivory: "#f3ead7"
 };
+var DRAG_THRESHOLD = 5;
+function legalMovesTo(game, from) {
+  if (!from)
+    return new Set;
+  try {
+    const moves = game.moves({ square: from, verbose: true });
+    return new Set(moves.map((m) => m.to));
+  } catch {
+    return new Set;
+  }
+}
 function fileIndex(square) {
   return FILES2.indexOf(square[0]);
 }
@@ -27498,19 +27509,19 @@ function ChessBoard({
   }, [game]);
   const [selected, setSelected] = import_react6.useState(null);
   const [pendingPromotion, setPendingPromotion] = import_react6.useState(null);
-  const targetSquares = import_react6.useMemo(() => {
-    if (!selected)
-      return new Set;
-    try {
-      const moves = game.moves({ square: selected, verbose: true });
-      return new Set(moves.map((m) => m.to));
-    } catch {
-      return new Set;
-    }
-  }, [selected, game]);
+  const [carried, setCarried] = import_react6.useState(null);
+  const boardRef = import_react6.useRef(null);
+  const dragRef = import_react6.useRef(null);
+  const carriedRef = import_react6.useRef(null);
+  const carriedPos = import_react6.useRef(null);
+  const endDragRef = import_react6.useRef(() => {});
+  const targetSquares = import_react6.useMemo(() => legalMovesTo(game, selected), [selected, game]);
   import_react6.useEffect(() => {
+    dragRef.current = null;
+    carriedPos.current = null;
     setSelected(null);
     setPendingPromotion(null);
+    setCarried(null);
   }, [fen]);
   const checkSquare = import_react6.useMemo(() => {
     if (!game.isCheck())
@@ -27529,6 +27540,127 @@ function ChessBoard({
     return map;
   }, [highlights]);
   const canPlay = interactive && !disabled && !pendingPromotion;
+  import_react6.useEffect(() => {
+    if (carried && !canPlay) {
+      dragRef.current = null;
+      carriedPos.current = null;
+      setCarried(null);
+      setSelected(null);
+    }
+  }, [canPlay, carried]);
+  import_react6.useLayoutEffect(() => {
+    if (!carried)
+      return;
+    const el = carriedRef.current;
+    const pos = carriedPos.current;
+    if (el && pos)
+      el.style.transform = `translate(${pos.x}px, ${pos.y}px) translate(-50%, -50%) scale(1.08)`;
+  }, [carried]);
+  import_react6.useEffect(() => {
+    const onRelease = (event, cancelled) => endDragRef.current(event, cancelled);
+    const onUp = (event) => onRelease(event, false);
+    const onCancel = (event) => onRelease(event, true);
+    window.addEventListener("pointerup", onUp);
+    window.addEventListener("pointercancel", onCancel);
+    return () => {
+      window.removeEventListener("pointerup", onUp);
+      window.removeEventListener("pointercancel", onCancel);
+    };
+  }, []);
+  function placeCarried(clientX, clientY) {
+    const rect = boardRef.current?.getBoundingClientRect();
+    if (!rect)
+      return;
+    const x = clientX - rect.left;
+    const y = clientY - rect.top;
+    carriedPos.current = { x, y };
+    const el = carriedRef.current;
+    if (el)
+      el.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%) scale(1.08)`;
+  }
+  function handleBoardPointerDown(event) {
+    if (!canPlay || dragRef.current)
+      return;
+    if (!event.isPrimary || event.button !== 0)
+      return;
+    const squareEl = event.target?.closest?.("[data-square]");
+    const square = squareEl?.dataset.square;
+    if (!square)
+      return;
+    const piece = cellMap.get(square);
+    if (!piece || piece.color !== game.turn())
+      return;
+    dragRef.current = { pointerId: event.pointerId, from: square, startX: event.clientX, startY: event.clientY, moved: false };
+  }
+  function handleBoardPointerMove(event) {
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId)
+      return;
+    if (!drag.moved) {
+      if (Math.hypot(event.clientX - drag.startX, event.clientY - drag.startY) < DRAG_THRESHOLD)
+        return;
+      const piece = canPlay ? cellMap.get(drag.from) : null;
+      if (!piece) {
+        dragRef.current = null;
+        return;
+      }
+      drag.moved = true;
+      try {
+        boardRef.current?.setPointerCapture(event.pointerId);
+      } catch {}
+      setSelected(drag.from);
+      carriedPos.current = { x: 0, y: 0 };
+      placeCarried(event.clientX, event.clientY);
+      setCarried({ from: drag.from, type: piece.type, color: piece.color });
+      return;
+    }
+    placeCarried(event.clientX, event.clientY);
+  }
+  function endDrag(event, cancelled) {
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId)
+      return;
+    dragRef.current = null;
+    if (drag.moved) {
+      try {
+        if (boardRef.current?.hasPointerCapture(event.pointerId))
+          boardRef.current.releasePointerCapture(event.pointerId);
+      } catch {}
+    }
+    if (!drag.moved)
+      return;
+    setCarried(null);
+    carriedPos.current = null;
+    if (cancelled || !canPlay) {
+      setSelected(null);
+      return;
+    }
+    const dropEl = document.elementFromPoint(event.clientX, event.clientY);
+    const square = dropEl?.closest?.("[data-square]")?.dataset.square ?? null;
+    if (!square || square === drag.from || !legalMovesTo(game, drag.from).has(square)) {
+      setSelected(null);
+      return;
+    }
+    const mover = cellMap.get(drag.from);
+    const promotionRank = mover?.color === "w" ? "8" : "1";
+    if (mover?.type === "p" && square[1] === promotionRank) {
+      setSelected(null);
+      setPendingPromotion({ from: drag.from, to: square, color: mover.color });
+      return;
+    }
+    setSelected(null);
+    onMove?.({ from: drag.from, to: square });
+  }
+  function handleLostPointerCapture(event) {
+    const drag = dragRef.current;
+    if (!drag || drag.pointerId !== event.pointerId || !drag.moved)
+      return;
+    dragRef.current = null;
+    carriedPos.current = null;
+    setCarried(null);
+    setSelected(null);
+  }
+  endDragRef.current = endDrag;
   function handleSquareClick(square) {
     if (!canPlay)
       return;
@@ -27579,9 +27711,15 @@ function ChessBoard({
   return /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
     className: "board-frame",
     children: /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
-      className: `board ${interactive && !disabled ? "board-playable" : ""}`,
+      ref: boardRef,
+      className: `board ${interactive && !disabled ? "board-playable" : ""} ${carried ? "is-dragging" : ""}`,
       role: "grid",
       "aria-label": label,
+      onPointerDown: handleBoardPointerDown,
+      onPointerMove: handleBoardPointerMove,
+      onPointerUp: (event) => endDrag(event, false),
+      onPointerCancel: (event) => endDrag(event, true),
+      onLostPointerCapture: handleLostPointerCapture,
       children: [
         squares.map(({ square, dark, piece, showRank, showFile }) => {
           const isSelected = selected === square;
@@ -27594,6 +27732,7 @@ function ChessBoard({
             "board-square",
             dark ? "square-dark" : "square-light",
             isSelected ? "is-selected" : "",
+            carried?.from === square ? "is-dragging-source" : "",
             isTarget ? isCapture ? "is-capture-target" : "is-target" : "",
             isLast ? "is-last" : "",
             isCheck ? "is-check" : "",
@@ -27602,6 +27741,7 @@ function ChessBoard({
           const pieceLabel = piece ? `${piece.color === "w" ? "White" : "Black"} ${PIECE_NAMES2[piece.type]}` : "empty";
           return /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("button", {
             type: "button",
+            "data-square": square,
             className: classes,
             onClick: () => handleSquareClick(square),
             disabled: !interactive || disabled,
@@ -27642,6 +27782,17 @@ function ChessBoard({
             arrow,
             orientation
           }, `${arrow.from}-${arrow.to}-${index}`, false, undefined, this))
+        }, undefined, false, undefined, this),
+        carried && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
+          ref: carriedRef,
+          className: "drag-piece",
+          "aria-hidden": "true",
+          children: /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("img", {
+            className: `piece piece-${carried.color}`,
+            src: `/pieces/${carried.color}${carried.type.toUpperCase()}.svg`,
+            alt: "",
+            draggable: false
+          }, undefined, false, undefined, this)
         }, undefined, false, undefined, this),
         pendingPromotion && /* @__PURE__ */ jsx_dev_runtime4.jsxDEV("div", {
           className: "promotion-veil",

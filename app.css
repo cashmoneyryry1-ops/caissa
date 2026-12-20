@@ -982,6 +982,41 @@ h1, h2, h3, h4, p {
   transform: translateY(-2px)scale(1.025);
 }
 
+.board-playable {
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.board.is-dragging, .board.is-dragging .board-square {
+  cursor: grabbing;
+}
+
+.board-square.is-dragging-source .piece {
+  opacity: 0;
+}
+
+.drag-piece {
+  position: absolute;
+  z-index: 9;
+  display: flex;
+  pointer-events: none;
+  will-change: transform;
+  justify-content: center;
+  align-items:  center;
+  width: 12.5%;
+  height: 12.5%;
+  top: 0;
+  left: 0;
+}
+
+.drag-piece .piece {
+  filter: drop-shadow(0 10px 8px #00000080);
+  width: 92%;
+  height: 92%;
+  transition: none;
+  transform: none;
+}
+
 .board-square.is-last:before {
   opacity: 1;
   background: #eecb864d;
